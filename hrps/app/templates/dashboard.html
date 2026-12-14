@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+{% if not ds %}
+<section class="card narrow"><h1>Dashboard</h1><p>There is no data to show yet.</p></section>
+{% else %}
+<form method="get" class="filters auto-submit" aria-label="Choose what to show">
+  <label for="dataset">Dataset</label>
+  <select id="dataset" name="dataset">
+    {% for d in datasets %}<option value="{{ d.id }}" {% if d.id == ds.id %}selected{% endif %}>{{ d.name }}</option>{% endfor %}
+  </select>
+  <label for="period">Period</label>
+  <select id="period" name="period">
+    {% for p, label in PERIOD_LABELS.items() %}<option value="{{ p }}" {% if p == period %}selected{% endif %}>{{ label }}</option>{% endfor %}
+  </select>
+  <label for="series">Series</label>
+  <select id="series" name="series">
+    {% for s in series_options %}<option value="{{ s }}" {% if s == series %}selected{% endif %}>{{ s }}</option>{% endfor %}
+  </select>
+  <button type="submit">Show</button>
+</form>
+
+<h1>{{ series }} <span class="muted">· {{ ds.name }}</span></h1>
+{% if not run %}
+<section class="card"><p>No forecasts yet for this dataset. A finance manager must train the models first.</p></section>
+{% else %}
+<p class="hint">Forecasts from training run {{ run.id }} (data to {{ run.data_last_month[:7] }}). Model used for this series: <strong>{{ model }}</strong>.
+  The range shows where actual revenue is expected to fall 8 times out of 10.</p>
+{% for w in warnings %}<div class="flash info">{{ w }}</div>{% endfor %}
+
+<div class="cards">
+  <div class="stat"><div class="label">Next month · {{ cards.next_month.label }}</div>
+    <div class="value">{{ cards.next_month.forecast|money(ds.currency, true) }}</div>
+    <div class="range">80% range {{ cards.next_month.lower|money(ds.currency, true) }} – {{ cards.next_month.upper|money(ds.currency, true) }}</div></div>
+  <div class="stat"><div class="label">Next quarter · {{ cards.next_quarter.label }}</div>
+    <div class="value">{{ cards.next_quarter.forecast|money(ds.currency, true) }}</div>
+    <div class="range">Range {{ cards.next_quarter.lower|money(ds.currency, true) }} – {{ cards.next_quarter.upper|money(ds.currency, true) }}
+      {% if cards.next_quarter.status != 'forecast' %}<br>{{ STATUS_LABELS[cards.next_quarter.status] }}{% endif %}</div></div>
+  <div class="stat"><div class="label">Next 12 months · {{ cards.next_12.label }}</div>
+    <div class="value">{{ cards.next_12.forecast|money(ds.currency, true) }}</div>
+    <div class="range">Range {{ cards.next_12.lower|money(ds.currency, true) }} – {{ cards.next_12.upper|money(ds.currency, true) }}</div></div>
+</div>
+
+<div class="grid2">
+  <section class="card chart-card">
+    <h2>History and forecast ({{ PERIOD_LABELS[period]|lower }})</h2>
+    <div class="chart-box"><canvas id="forecast-chart" role="img" aria-label="Chart of actual revenue, forecast and 80% range"
+      data-url="{{ url_for('dashboard.chart_data', dataset=ds.id, series=series, period=period) }}"
+      data-highlight="{{ highlight }}"></canvas></div>
+    <p class="hint">Black: actual revenue. Blue: forecast. Shaded: 80% range. Red points: months with an alert.</p>
+  </section>
+  {% if shares %}
+  <section class="card chart-card">
+    <h2>Share of next 12 months by department</h2>
+    <div class="chart-box"><canvas id="share-chart" role="img" aria-label="Chart of each department's share of the forecast"></canvas></div>
+  </section>
+  {% endif %}
+</div>
+
+<section class="card">
+  <div class="pagehead">
+    <h2>Forecast table</h2>
+    {% if can('export') %}
+    <div>
+      <a class="button" href="{{ url_for('dashboard.export_csv', dataset=ds.id, period=period) }}">Export CSV</a>
+      <a class="button secondary" href="{{ url_for('dashboard.print_view', dataset=ds.id, period=period) }}">Print view</a>
+    </div>
+    {% endif %}
+  </div>
+  <table class="data">
+    <thead><tr><th>Period</th><th class="num">Forecast</th><th class="num">Low (80%)</th><th class="num">High (80%)</th><th class="num">Actual so far</th><th>Type</th></tr></thead>
+    <tbody>
+    {% for r in table %}
+      <tr><td>{{ r.period }}</td><td class="num">{{ r.forecast|money(ds.currency) }}</td><td class="num">{{ r.lower|money(ds.currency) }}</td>
+          <td class="num">{{ r.upper|money(ds.currency) }}</td><td class="num">{{ r.actual_part|money(ds.currency) if r.actual_part else '' }}</td>
+          <td>{{ STATUS_LABELS[r.status] }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% if period != 'M' %}<p class="hint">Quarterly and annual figures are sums of the monthly forecasts. The low/high values are the sums of the monthly ranges, so they are a little wider than a true 80% range.</p>{% endif %}
+</section>
+{% endif %}
+{% endif %}
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

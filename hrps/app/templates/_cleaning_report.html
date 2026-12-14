@@ -1,0 +1,27 @@
+<table class="data small summary">
+  <tbody>
+    <tr><th>Rows read</th><td>{{ report.rows_in }}</td></tr>
+    <tr><th>Checked at level</th><td>{{ report.level }}</td></tr>
+    <tr><th>Duplicate rows removed</th><td>{{ report.duplicates_removed }}</td></tr>
+    <tr><th>Missing months inserted</th><td>{{ report.months_inserted }}</td></tr>
+    <tr><th>Missing values filled</th><td>{{ report.values_filled }}</td></tr>
+    <tr><th>Data-entry errors replaced</th><td>{{ report.outliers_replaced }}</td></tr>
+    <tr><th>Zero or negative values replaced</th><td>{{ report.nonpositive_replaced }}</td></tr>
+    <tr><th>Months</th><td>{{ report.months }} ({{ report.first_month }} to {{ report.last_month }})</td></tr>
+  </tbody>
+</table>
+{% if report.changes %}
+<h3>Changed cells ({{ report.changes|length }})</h3>
+<table class="data small">
+  <thead><tr><th>Month</th><th>Department</th><th>Payer type</th><th>Action</th><th>Old value</th><th>New value</th><th>Reason</th></tr></thead>
+  <tbody>
+  {% for c in report.changes %}
+    <tr><td>{{ c.month }}</td><td>{{ c.department }}</td><td>{{ c.payer_type or '' }}</td><td>{{ c.action }}</td>
+        <td class="num">{{ c.old|number(2) if c.old is not none else 'missing' }}</td><td class="num">{{ c.new|number(2) }}</td>
+        <td>{{ c.reason or '' }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>No cells needed to be changed.</p>
+{% endif %}

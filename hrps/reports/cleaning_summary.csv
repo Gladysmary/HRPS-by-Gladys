@@ -1,0 +1,4 @@
+dataset,rows_in,level,duplicates_removed,months_inserted,values_filled,outliers_replaced,nonpositive_replaced,months,first_month,last_month,departments
+TH01,2880,department x payer type,0,0,0,0,0,120,2016-01,2025-12,8
+TH01_raw,2884,department x payer type,4,0,27,4,0,120,2016-01,2025-12,8
+MD_H09,1080,department,0,0,0,1,0,120,2016-07,2026-06,9

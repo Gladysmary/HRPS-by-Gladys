@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Add new months{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Add new months of revenue</h1>
+  {% if errors %}
+  <div class="flash error">
+    <strong>The new months were not added:</strong>
+    <ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul>
+    {% if existing %}If you really want to replace these months, tick "Replace months that already exist" and upload the file again.{% endif %}
+  </div>
+  {% endif %}
+  {% if datasets %}
+  <form method="post" enctype="multipart/form-data">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="dataset_id">Dataset</label>
+    <select id="dataset_id" name="dataset_id" required>
+      {% for d in datasets %}<option value="{{ d.id }}" {% if d.id == form.dataset_id %}selected{% endif %}>{{ d.name }} (data to {{ d.last_month[:7] }})</option>{% endfor %}
+    </select>
+    <label for="file">CSV file with the new months (same columns as the original upload)</label>
+    <input id="file" name="file" type="file" accept=".csv,text/csv" required>
+    <label class="check"><input type="checkbox" name="replace" {% if form.replace %}checked{% endif %}> Replace months that already exist</label>
+    <p class="hint">The new rows are checked and cleaned against the existing history. Each new month is compared with the forecast that was in use, and an alert is raised if it falls outside the 80% range. The models are then retrained automatically.</p>
+    <button type="submit">Add months and retrain</button>
+  </form>
+  {% else %}
+  <p>No datasets yet. <a href="{{ url_for('data.upload') }}">Upload one first</a>.</p>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit user' if user else 'Add a user' }}{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>{{ 'Edit user ' ~ user.username if user else 'Add a user' }}</h1>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="full_name">Full name</label>
+    <input id="full_name" name="full_name" required maxlength="100" value="{{ form.full_name or '' }}">
+    {% if not user %}
+    <label for="username">Username</label>
+    <input id="username" name="username" required maxlength="40" value="{{ form.username or '' }}">
+    {% endif %}
+    <label for="role">Role</label>
+    <select id="role" name="role" required>
+      <option value="">Choose…</option>
+      {% for key, label in role_label.items() %}
+      <option value="{{ key }}" {% if form.role == key %}selected{% endif %}>{{ label }}</option>
+      {% endfor %}
+    </select>
+    <label for="department">Department (Heads of Department only)</label>
+    <input id="department" name="department" list="dept-list" maxlength="100" value="{{ form.department or '' }}">
+    <datalist id="dept-list">{% for d in departments %}<option value="{{ d }}">{% endfor %}</datalist>
+    <p class="hint">Must match the department name used in the uploaded data.</p>
+    {% if user %}
+    <label class="check"><input type="checkbox" name="is_active" {% if form.is_active %}checked{% endif %}> Account is active</label>
+    <label for="password">New password (leave empty to keep the current one)</label>
+    <input id="password" name="password" type="password" minlength="8">
+    {% else %}
+    <label for="password">Initial password</label>
+    <input id="password" name="password" type="password" required minlength="8">
+    {% endif %}
+    <p class="hint">At least 8 characters, with letters and numbers. The user must change it at their next log-in.</p>
+    <button type="submit">Save</button>
+    <a href="{{ url_for('admin.users') }}">Cancel</a>
+  </form>
+</section>
+{% endblock %}

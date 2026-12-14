@@ -1,0 +1,7 @@
+pip-audit run on 2026-12-14T11:49Z
+
+== requirements.txt ==
+No known vulnerabilities found
+
+== installed environment (incl. dependencies) ==
+No known vulnerabilities found

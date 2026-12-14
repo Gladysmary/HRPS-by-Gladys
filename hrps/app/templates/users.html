@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Users{% endblock %}
+{% block content %}
+<div class="pagehead">
+  <h1>Users</h1>
+  <a class="button" href="{{ url_for('admin.new_user') }}">Add a user</a>
+</div>
+<table class="data">
+  <thead><tr><th>Username</th><th>Full name</th><th>Role</th><th>Department</th><th>Status</th><th>Last log-in</th><th></th></tr></thead>
+  <tbody>
+  {% for u in users %}
+    <tr>
+      <td>{{ u.username }}</td><td>{{ u.full_name }}</td><td>{{ role_label[u.role] }}</td>
+      <td>{{ u.department or '' }}</td>
+      <td>{% if u.is_active %}Active{% else %}<span class="muted">Deactivated</span>{% endif %}
+          {% if u.must_change_password %}<span class="tag">must change password</span>{% endif %}</td>
+      <td>{{ (u.last_login_at or '')[:16].replace('T', ' ') }}</td>
+      <td><a href="{{ url_for('admin.edit_user', user_id=u.id) }}">Edit</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

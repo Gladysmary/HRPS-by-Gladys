@@ -1,0 +1,289 @@
+date,department,revenue,payer_type
+2025-01-01,Emergency (A&E),2080496.66,NHIA/HMO
+2025-01-01,Emergency (A&E),7816550.53,Out-of-pocket
+2025-01-01,Emergency (A&E),915584.32,Retainership/Other
+2025-01-01,Inpatient/Wards,4009229.81,NHIA/HMO
+2025-01-01,Inpatient/Wards,15358436.62,Out-of-pocket
+2025-01-01,Inpatient/Wards,1704538.23,Retainership/Other
+2025-01-01,Laboratory,5045455.74,NHIA/HMO
+2025-01-01,Laboratory,18535546.71,Out-of-pocket
+2025-01-01,Laboratory,2142615.93,Retainership/Other
+2025-01-01,Maternity/O&G,3073745.07,NHIA/HMO
+2025-01-01,Maternity/O&G,12336187.72,Out-of-pocket
+2025-01-01,Maternity/O&G,1463621.71,Retainership/Other
+2025-01-01,Outpatient/Consult,2689849.58,NHIA/HMO
+2025-01-01,Outpatient/Consult,10108136.28,Out-of-pocket
+2025-01-01,Outpatient/Consult,1178607.05,Retainership/Other
+2025-01-01,Pharmacy,8656010.44,NHIA/HMO
+2025-01-01,Pharmacy,33939593.98,Out-of-pocket
+2025-01-01,Pharmacy,4085327.59,Retainership/Other
+2025-01-01,Radiology/Imaging,2641958.70,NHIA/HMO
+2025-01-01,Radiology/Imaging,9557172.47,Out-of-pocket
+2025-01-01,Radiology/Imaging,1147020.23,Retainership/Other
+2025-01-01,Surgery/Theatre,4225629.29,NHIA/HMO
+2025-01-01,Surgery/Theatre,17994338.17,Out-of-pocket
+2025-01-01,Surgery/Theatre,2045275.35,Retainership/Other
+2025-02-01,Emergency (A&E),2105925.01,NHIA/HMO
+2025-02-01,Emergency (A&E),8006388.24,Out-of-pocket
+2025-02-01,Emergency (A&E),892877.57,Retainership/Other
+2025-02-01,Inpatient/Wards,4235517.06,NHIA/HMO
+2025-02-01,Inpatient/Wards,15424546.81,Out-of-pocket
+2025-02-01,Inpatient/Wards,1811889.68,Retainership/Other
+2025-02-01,Laboratory,5081643.02,NHIA/HMO
+2025-02-01,Laboratory,21587280.16,Out-of-pocket
+2025-02-01,Laboratory,2140833.07,Retainership/Other
+2025-02-01,Maternity/O&G,2989921.01,NHIA/HMO
+2025-02-01,Maternity/O&G,11663540.65,Out-of-pocket
+2025-02-01,Maternity/O&G,1317256.56,Retainership/Other
+2025-02-01,Outpatient/Consult,2685380.72,NHIA/HMO
+2025-02-01,Outpatient/Consult,10053828.75,Out-of-pocket
+2025-02-01,Outpatient/Consult,1162411.49,Retainership/Other
+2025-02-01,Pharmacy,8498441.33,NHIA/HMO
+2025-02-01,Pharmacy,30924423.62,Out-of-pocket
+2025-02-01,Pharmacy,3438947.57,Retainership/Other
+2025-02-01,Radiology/Imaging,2778017.74,NHIA/HMO
+2025-02-01,Radiology/Imaging,10861838.88,Out-of-pocket
+2025-02-01,Radiology/Imaging,1229119.39,Retainership/Other
+2025-02-01,Surgery/Theatre,4609767.98,NHIA/HMO
+2025-02-01,Surgery/Theatre,17779887.91,Out-of-pocket
+2025-02-01,Surgery/Theatre,2072328.49,Retainership/Other
+2025-03-01,Emergency (A&E),1802792.23,NHIA/HMO
+2025-03-01,Emergency (A&E),6803802.32,Out-of-pocket
+2025-03-01,Emergency (A&E),751085.31,Retainership/Other
+2025-03-01,Inpatient/Wards,3393170.35,NHIA/HMO
+2025-03-01,Inpatient/Wards,13650283.62,Out-of-pocket
+2025-03-01,Inpatient/Wards,1517402.28,Retainership/Other
+2025-03-01,Laboratory,4644347.54,NHIA/HMO
+2025-03-01,Laboratory,17585627.69,Out-of-pocket
+2025-03-01,Laboratory,1893923.76,Retainership/Other
+2025-03-01,Maternity/O&G,3346649.70,NHIA/HMO
+2025-03-01,Maternity/O&G,12645324.95,Out-of-pocket
+2025-03-01,Maternity/O&G,1353665.18,Retainership/Other
+2025-03-01,Outpatient/Consult,2565317.85,NHIA/HMO
+2025-03-01,Outpatient/Consult,9745012.10,Out-of-pocket
+2025-03-01,Outpatient/Consult,1042276.89,Retainership/Other
+2025-03-01,Pharmacy,9189617.10,NHIA/HMO
+2025-03-01,Pharmacy,33309298.17,Out-of-pocket
+2025-03-01,Pharmacy,3996255.36,Retainership/Other
+2025-03-01,Radiology/Imaging,2649230.38,NHIA/HMO
+2025-03-01,Radiology/Imaging,10365722.12,Out-of-pocket
+2025-03-01,Radiology/Imaging,1170779.48,Retainership/Other
+2025-03-01,Surgery/Theatre,4306203.02,NHIA/HMO
+2025-03-01,Surgery/Theatre,17897762.42,Out-of-pocket
+2025-03-01,Surgery/Theatre,1926748.07,Retainership/Other
+2025-04-01,Emergency (A&E),1998515.45,NHIA/HMO
+2025-04-01,Emergency (A&E),7813318.15,Out-of-pocket
+2025-04-01,Emergency (A&E),907350.77,Retainership/Other
+2025-04-01,Inpatient/Wards,3878171.08,NHIA/HMO
+2025-04-01,Inpatient/Wards,14155744.88,Out-of-pocket
+2025-04-01,Inpatient/Wards,1713736.42,Retainership/Other
+2025-04-01,Laboratory,5484619.57,NHIA/HMO
+2025-04-01,Laboratory,20504587.08,Out-of-pocket
+2025-04-01,Laboratory,2310645.71,Retainership/Other
+2025-04-01,Maternity/O&G,2849347.16,NHIA/HMO
+2025-04-01,Maternity/O&G,11538697.60,Out-of-pocket
+2025-04-01,Maternity/O&G,1308922.99,Retainership/Other
+2025-04-01,Outpatient/Consult,2997237.50,NHIA/HMO
+2025-04-01,Outpatient/Consult,11281737.60,Out-of-pocket
+2025-04-01,Outpatient/Consult,1292957.26,Retainership/Other
+2025-04-01,Pharmacy,9555630.55,NHIA/HMO
+2025-04-01,Pharmacy,35086578.22,Out-of-pocket
+2025-04-01,Pharmacy,4005462.40,Retainership/Other
+2025-04-01,Radiology/Imaging,2993211.24,NHIA/HMO
+2025-04-01,Radiology/Imaging,11376053.13,Out-of-pocket
+2025-04-01,Radiology/Imaging,1261717.38,Retainership/Other
+2025-04-01,Surgery/Theatre,4323513.13,NHIA/HMO
+2025-04-01,Surgery/Theatre,16670555.15,Out-of-pocket
+2025-04-01,Surgery/Theatre,1785768.46,Retainership/Other
+2025-05-01,Emergency (A&E),2185895.24,NHIA/HMO
+2025-05-01,Emergency (A&E),8870371.31,Out-of-pocket
+2025-05-01,Emergency (A&E),950273.67,Retainership/Other
+2025-05-01,Inpatient/Wards,4118161.85,NHIA/HMO
+2025-05-01,Inpatient/Wards,15719772.05,Out-of-pocket
+2025-05-01,Inpatient/Wards,1806771.89,Retainership/Other
+2025-05-01,Laboratory,5919614.27,NHIA/HMO
+2025-05-01,Laboratory,22755211.56,Out-of-pocket
+2025-05-01,Laboratory,2704212.92,Retainership/Other
+2025-05-01,Maternity/O&G,3245806.03,NHIA/HMO
+2025-05-01,Maternity/O&G,11899788.28,Out-of-pocket
+2025-05-01,Maternity/O&G,1317083.30,Retainership/Other
+2025-05-01,Outpatient/Consult,2793670.00,NHIA/HMO
+2025-05-01,Outpatient/Consult,11236014.47,Out-of-pocket
+2025-05-01,Outpatient/Consult,1236525.39,Retainership/Other
+2025-05-01,Pharmacy,9178972.74,NHIA/HMO
+2025-05-01,Pharmacy,36135081.38,Out-of-pocket
+2025-05-01,Pharmacy,4029010.59,Retainership/Other
+2025-05-01,Radiology/Imaging,2523631.24,NHIA/HMO
+2025-05-01,Radiology/Imaging,10480106.38,Out-of-pocket
+2025-05-01,Radiology/Imaging,1162826.80,Retainership/Other
+2025-05-01,Surgery/Theatre,4373821.06,NHIA/HMO
+2025-05-01,Surgery/Theatre,16979682.80,Out-of-pocket
+2025-05-01,Surgery/Theatre,1891941.77,Retainership/Other
+2025-06-01,Emergency (A&E),2197458.51,NHIA/HMO
+2025-06-01,Emergency (A&E),8515511.84,Out-of-pocket
+2025-06-01,Emergency (A&E),931708.73,Retainership/Other
+2025-06-01,Inpatient/Wards,4276868.52,NHIA/HMO
+2025-06-01,Inpatient/Wards,16765846.20,Out-of-pocket
+2025-06-01,Inpatient/Wards,1713602.58,Retainership/Other
+2025-06-01,Laboratory,5214775.65,NHIA/HMO
+2025-06-01,Laboratory,20211295.77,Out-of-pocket
+2025-06-01,Laboratory,2215230.78,Retainership/Other
+2025-06-01,Maternity/O&G,3149138.04,NHIA/HMO
+2025-06-01,Maternity/O&G,11371281.86,Out-of-pocket
+2025-06-01,Maternity/O&G,1346299.05,Retainership/Other
+2025-06-01,Outpatient/Consult,3222138.18,NHIA/HMO
+2025-06-01,Outpatient/Consult,12310382.17,Out-of-pocket
+2025-06-01,Outpatient/Consult,1317847.46,Retainership/Other
+2025-06-01,Pharmacy,9552595.54,NHIA/HMO
+2025-06-01,Pharmacy,37035556.41,Out-of-pocket
+2025-06-01,Pharmacy,4080150.80,Retainership/Other
+2025-06-01,Radiology/Imaging,3125668.94,NHIA/HMO
+2025-06-01,Radiology/Imaging,11949092.04,Out-of-pocket
+2025-06-01,Radiology/Imaging,1293456.35,Retainership/Other
+2025-06-01,Surgery/Theatre,4174550.97,NHIA/HMO
+2025-06-01,Surgery/Theatre,16165248.45,Out-of-pocket
+2025-06-01,Surgery/Theatre,1706678.30,Retainership/Other
+2025-07-01,Emergency (A&E),1936703.56,NHIA/HMO
+2025-07-01,Emergency (A&E),7515795.59,Out-of-pocket
+2025-07-01,Emergency (A&E),900012.81,Retainership/Other
+2025-07-01,Inpatient/Wards,3898081.71,NHIA/HMO
+2025-07-01,Inpatient/Wards,15712482.15,Out-of-pocket
+2025-07-01,Inpatient/Wards,1860109.88,Retainership/Other
+2025-07-01,Laboratory,5380323.24,NHIA/HMO
+2025-07-01,Laboratory,20965998.67,Out-of-pocket
+2025-07-01,Laboratory,2344087.03,Retainership/Other
+2025-07-01,Maternity/O&G,3283559.68,NHIA/HMO
+2025-07-01,Maternity/O&G,12622542.16,Out-of-pocket
+2025-07-01,Maternity/O&G,1385472.07,Retainership/Other
+2025-07-01,Outpatient/Consult,3243507.97,NHIA/HMO
+2025-07-01,Outpatient/Consult,12454485.95,Out-of-pocket
+2025-07-01,Outpatient/Consult,1371901.40,Retainership/Other
+2025-07-01,Pharmacy,10727076.47,NHIA/HMO
+2025-07-01,Pharmacy,38968484.70,Out-of-pocket
+2025-07-01,Pharmacy,4606742.54,Retainership/Other
+2025-07-01,Radiology/Imaging,2538328.03,NHIA/HMO
+2025-07-01,Radiology/Imaging,9958083.88,Out-of-pocket
+2025-07-01,Radiology/Imaging,1109203.25,Retainership/Other
+2025-07-01,Surgery/Theatre,4391925.18,NHIA/HMO
+2025-07-01,Surgery/Theatre,17513781.62,Out-of-pocket
+2025-07-01,Surgery/Theatre,1892551.28,Retainership/Other
+2025-08-01,Emergency (A&E),2172259.63,NHIA/HMO
+2025-08-01,Emergency (A&E),9186125.07,Out-of-pocket
+2025-08-01,Emergency (A&E),978477.68,Retainership/Other
+2025-08-01,Inpatient/Wards,4282119.71,NHIA/HMO
+2025-08-01,Inpatient/Wards,15772234.22,Out-of-pocket
+2025-08-01,Inpatient/Wards,1709637.36,Retainership/Other
+2025-08-01,Laboratory,5651409.04,NHIA/HMO
+2025-08-01,Laboratory,21447149.10,Out-of-pocket
+2025-08-01,Laboratory,2630809.46,Retainership/Other
+2025-08-01,Maternity/O&G,3188180.39,NHIA/HMO
+2025-08-01,Maternity/O&G,13699819.17,Out-of-pocket
+2025-08-01,Maternity/O&G,1474541.77,Retainership/Other
+2025-08-01,Outpatient/Consult,2908399.30,NHIA/HMO
+2025-08-01,Outpatient/Consult,11982203.44,Out-of-pocket
+2025-08-01,Outpatient/Consult,1224377.73,Retainership/Other
+2025-08-01,Pharmacy,10116432.65,NHIA/HMO
+2025-08-01,Pharmacy,37751609.66,Out-of-pocket
+2025-08-01,Pharmacy,4326961.22,Retainership/Other
+2025-08-01,Radiology/Imaging,2576184.35,NHIA/HMO
+2025-08-01,Radiology/Imaging,9933695.35,Out-of-pocket
+2025-08-01,Radiology/Imaging,1013460.52,Retainership/Other
+2025-08-01,Surgery/Theatre,4863749.64,NHIA/HMO
+2025-08-01,Surgery/Theatre,18708634.50,Out-of-pocket
+2025-08-01,Surgery/Theatre,2000858.64,Retainership/Other
+2025-09-01,Emergency (A&E),1920346.24,NHIA/HMO
+2025-09-01,Emergency (A&E),7102396.31,Out-of-pocket
+2025-09-01,Emergency (A&E),830926.09,Retainership/Other
+2025-09-01,Inpatient/Wards,4214078.94,NHIA/HMO
+2025-09-01,Inpatient/Wards,16796525.26,Out-of-pocket
+2025-09-01,Inpatient/Wards,1817643.18,Retainership/Other
+2025-09-01,Laboratory,5624602.41,NHIA/HMO
+2025-09-01,Laboratory,20751009.88,Out-of-pocket
+2025-09-01,Laboratory,2435751.49,Retainership/Other
+2025-09-01,Maternity/O&G,3211565.05,NHIA/HMO
+2025-09-01,Maternity/O&G,12928453.28,Out-of-pocket
+2025-09-01,Maternity/O&G,1433911.24,Retainership/Other
+2025-09-01,Outpatient/Consult,3140049.36,NHIA/HMO
+2025-09-01,Outpatient/Consult,11692881.43,Out-of-pocket
+2025-09-01,Outpatient/Consult,1287470.41,Retainership/Other
+2025-09-01,Pharmacy,10448889.85,NHIA/HMO
+2025-09-01,Pharmacy,37208963.88,Out-of-pocket
+2025-09-01,Pharmacy,4659003.13,Retainership/Other
+2025-09-01,Radiology/Imaging,2552080.49,NHIA/HMO
+2025-09-01,Radiology/Imaging,9280938.02,Out-of-pocket
+2025-09-01,Radiology/Imaging,1055058.10,Retainership/Other
+2025-09-01,Surgery/Theatre,4919346.57,NHIA/HMO
+2025-09-01,Surgery/Theatre,18272467.61,Out-of-pocket
+2025-09-01,Surgery/Theatre,2125254.19,Retainership/Other
+2025-10-01,Emergency (A&E),2096464.04,NHIA/HMO
+2025-10-01,Emergency (A&E),7794031.03,Out-of-pocket
+2025-10-01,Emergency (A&E),896495.97,Retainership/Other
+2025-10-01,Inpatient/Wards,4518290.20,NHIA/HMO
+2025-10-01,Inpatient/Wards,17586132.77,Out-of-pocket
+2025-10-01,Inpatient/Wards,2035576.14,Retainership/Other
+2025-10-01,Laboratory,6194322.84,NHIA/HMO
+2025-10-01,Laboratory,23236226.31,Out-of-pocket
+2025-10-01,Laboratory,2758582.85,Retainership/Other
+2025-10-01,Maternity/O&G,3890495.65,NHIA/HMO
+2025-10-01,Maternity/O&G,13770920.71,Out-of-pocket
+2025-10-01,Maternity/O&G,1593409.68,Retainership/Other
+2025-10-01,Outpatient/Consult,3281159.55,NHIA/HMO
+2025-10-01,Outpatient/Consult,12372905.75,Out-of-pocket
+2025-10-01,Outpatient/Consult,1390897.24,Retainership/Other
+2025-10-01,Pharmacy,10029025.21,NHIA/HMO
+2025-10-01,Pharmacy,37945938.53,Out-of-pocket
+2025-10-01,Pharmacy,4180552.71,Retainership/Other
+2025-10-01,Radiology/Imaging,3118596.34,NHIA/HMO
+2025-10-01,Radiology/Imaging,11639788.51,Out-of-pocket
+2025-10-01,Radiology/Imaging,1306598.33,Retainership/Other
+2025-10-01,Surgery/Theatre,5496034.37,NHIA/HMO
+2025-10-01,Surgery/Theatre,20252284.45,Out-of-pocket
+2025-10-01,Surgery/Theatre,2155141.45,Retainership/Other
+2025-11-01,Emergency (A&E),2239460.09,NHIA/HMO
+2025-11-01,Emergency (A&E),8017274.00,Out-of-pocket
+2025-11-01,Emergency (A&E),952141.58,Retainership/Other
+2025-11-01,Inpatient/Wards,4318620.00,NHIA/HMO
+2025-11-01,Inpatient/Wards,16471176.64,Out-of-pocket
+2025-11-01,Inpatient/Wards,1893291.25,Retainership/Other
+2025-11-01,Laboratory,5711706.29,NHIA/HMO
+2025-11-01,Laboratory,20530795.32,Out-of-pocket
+2025-11-01,Laboratory,2355376.39,Retainership/Other
+2025-11-01,Maternity/O&G,3200630.83,NHIA/HMO
+2025-11-01,Maternity/O&G,12726027.39,Out-of-pocket
+2025-11-01,Maternity/O&G,1388551.16,Retainership/Other
+2025-11-01,Outpatient/Consult,2990989.09,NHIA/HMO
+2025-11-01,Outpatient/Consult,11435591.33,Out-of-pocket
+2025-11-01,Outpatient/Consult,1241090.86,Retainership/Other
+2025-11-01,Pharmacy,10183091.94,NHIA/HMO
+2025-11-01,Pharmacy,38792523.36,Out-of-pocket
+2025-11-01,Pharmacy,4549679.90,Retainership/Other
+2025-11-01,Radiology/Imaging,2899383.03,NHIA/HMO
+2025-11-01,Radiology/Imaging,10550807.46,Out-of-pocket
+2025-11-01,Radiology/Imaging,1190555.21,Retainership/Other
+2025-11-01,Surgery/Theatre,4311710.41,NHIA/HMO
+2025-11-01,Surgery/Theatre,18067986.54,Out-of-pocket
+2025-11-01,Surgery/Theatre,1890172.34,Retainership/Other
+2025-12-01,Emergency (A&E),1896304.05,NHIA/HMO
+2025-12-01,Emergency (A&E),7509691.65,Out-of-pocket
+2025-12-01,Emergency (A&E),814087.19,Retainership/Other
+2025-12-01,Inpatient/Wards,3692347.49,NHIA/HMO
+2025-12-01,Inpatient/Wards,14222665.25,Out-of-pocket
+2025-12-01,Inpatient/Wards,1556680.98,Retainership/Other
+2025-12-01,Laboratory,4227104.63,NHIA/HMO
+2025-12-01,Laboratory,15865495.08,Out-of-pocket
+2025-12-01,Laboratory,1880823.48,Retainership/Other
+2025-12-01,Maternity/O&G,3237467.32,NHIA/HMO
+2025-12-01,Maternity/O&G,12900173.76,Out-of-pocket
+2025-12-01,Maternity/O&G,1524343.93,Retainership/Other
+2025-12-01,Outpatient/Consult,2340888.63,NHIA/HMO
+2025-12-01,Outpatient/Consult,8590394.35,Out-of-pocket
+2025-12-01,Outpatient/Consult,1004435.91,Retainership/Other
+2025-12-01,Pharmacy,8358689.66,NHIA/HMO
+2025-12-01,Pharmacy,31670171.08,Out-of-pocket
+2025-12-01,Pharmacy,3938013.64,Retainership/Other
+2025-12-01,Radiology/Imaging,2350111.52,NHIA/HMO
+2025-12-01,Radiology/Imaging,8980791.59,Out-of-pocket
+2025-12-01,Radiology/Imaging,1064466.67,Retainership/Other
+2025-12-01,Surgery/Theatre,4372379.59,NHIA/HMO
+2025-12-01,Surgery/Theatre,15667729.00,Out-of-pocket
+2025-12-01,Surgery/Theatre,1898732.37,Retainership/Other

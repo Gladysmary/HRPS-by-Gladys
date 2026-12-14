@@ -1,0 +1,11 @@
+series,model,MASE,baseline_MASE,beats_baseline
+Hospital total,SARIMA,0.7363,1.1518,True
+Emergency (A&E),XGBoost,0.4946,0.6380,True
+Inpatient/Wards,Holt-Winters,0.5124,0.5710,True
+Laboratory,SARIMA,0.5910,1.0178,True
+Maternity/O&G,XGBoost,0.6783,0.9798,True
+Other Services,XGBoost,0.8498,1.1536,True
+Outpatient/Consult,XGBoost,0.4576,0.4670,True
+Pharmacy,SARIMA,0.8264,1.4307,True
+Radiology/Imaging,Holt-Winters,0.8660,0.9089,True
+Surgery/Theatre,XGBoost,0.6570,0.7825,True

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Alerts{% endblock %}
+{% block content %}
+<h1>Revenue alerts</h1>
+<p class="note">An 80% range is expected to miss about 1 month in 5, so an alert means <em>check this</em>, not <em>this is an error</em>.</p>
+{% if not ds %}
+<p>There is no data to show yet.</p>
+{% else %}
+<form method="get" class="filters auto-submit">
+  <label for="dataset">Dataset</label>
+  <select id="dataset" name="dataset">
+    {% for d in datasets %}<option value="{{ d.id }}" {% if d.id == ds.id %}selected{% endif %}>{{ d.name }}</option>{% endfor %}
+  </select>
+  <label for="series">Series</label>
+  <select id="series" name="series">
+    <option value="">All series</option>
+    {% for s in series_options %}<option value="{{ s }}" {% if s == series %}selected{% endif %}>{{ s }}</option>{% endfor %}
+  </select>
+  <button type="submit">Filter</button>
+</form>
+<table class="data">
+  <thead><tr><th>Series</th><th>Month</th><th class="num">Actual</th><th class="num">Forecast</th><th class="num">80% range</th><th class="num">Difference</th><th>Direction</th><th>Raised</th><th></th></tr></thead>
+  <tbody>
+  {% for a in alerts %}
+    <tr><td>{{ a.series }}</td><td>{{ a.month[:7] }}</td><td class="num">{{ a.actual|money(ds.currency) }}</td>
+        <td class="num">{{ a.forecast|money(ds.currency) }}</td>
+        <td class="num">{{ a.lower|money(ds.currency) }} – {{ a.upper|money(ds.currency) }}</td>
+        <td class="num">{{ '%+.1f'|format(a.pct_diff) }}%</td>
+        <td><span class="dir-{{ a.direction }}">{{ 'Above range' if a.direction == 'above' else 'Below range' }}</span></td>
+        <td>{{ a.raised_at[:10] }}</td>
+        <td><a href="{{ url_for('dashboard.dashboard', dataset=ds.id, series=a.series, period='M', highlight=a.month[:7]) }}">Show on chart</a></td></tr>
+  {% else %}
+    <tr><td colspan="9">No alerts.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

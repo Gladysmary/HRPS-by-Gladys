@@ -1,0 +1,277 @@
+{
+  "rows_in": 2884,
+  "level": "department x payer type",
+  "duplicates_removed": 4,
+  "months_inserted": 0,
+  "values_filled": 27,
+  "outliers_replaced": 4,
+  "nonpositive_replaced": 0,
+  "changes": [
+    {
+      "month": "2023-03",
+      "department": "Emergency (A&E)",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 1327557.33
+    },
+    {
+      "month": "2019-06",
+      "department": "Emergency (A&E)",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 347830.45
+    },
+    {
+      "month": "2017-03",
+      "department": "Inpatient/Wards",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 4745241.95
+    },
+    {
+      "month": "2024-12",
+      "department": "Inpatient/Wards",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 1477796.11
+    },
+    {
+      "month": "2016-03",
+      "department": "Laboratory",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 1229782.61
+    },
+    {
+      "month": "2022-06",
+      "department": "Laboratory",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 2656701.03
+    },
+    {
+      "month": "2020-12",
+      "department": "Laboratory",
+      "payer_type": "Out-of-pocket",
+      "action": "outlier replaced with local median",
+      "reason": "robust z = -33.2, 24.5x below local median",
+      "old": 378051.66,
+      "new": 9281043.64
+    },
+    {
+      "month": "2018-03",
+      "department": "Laboratory",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 7070986.45
+    },
+    {
+      "month": "2019-10",
+      "department": "Laboratory",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 8861876.59
+    },
+    {
+      "month": "2020-08",
+      "department": "Laboratory",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 8417785.88
+    },
+    {
+      "month": "2017-11",
+      "department": "Laboratory",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 521227.8
+    },
+    {
+      "month": "2016-05",
+      "department": "Maternity/O&G",
+      "payer_type": "NHIA/HMO",
+      "action": "outlier replaced with local median",
+      "reason": "robust z = -41.5, 20.1x below local median",
+      "old": 35653.45,
+      "new": 716553.31
+    },
+    {
+      "month": "2016-07",
+      "department": "Maternity/O&G",
+      "payer_type": "NHIA/HMO",
+      "action": "outlier replaced with local median",
+      "reason": "robust z = 32.9, 10.7x above local median",
+      "old": 7806970.0,
+      "new": 727654.47
+    },
+    {
+      "month": "2016-08",
+      "department": "Maternity/O&G",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 767421.09
+    },
+    {
+      "month": "2021-07",
+      "department": "Maternity/O&G",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 4985092.26
+    },
+    {
+      "month": "2017-08",
+      "department": "Maternity/O&G",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 323426.18
+    },
+    {
+      "month": "2017-06",
+      "department": "Outpatient/Consult",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 3635826.48
+    },
+    {
+      "month": "2019-12",
+      "department": "Outpatient/Consult",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 4150654.25
+    },
+    {
+      "month": "2016-03",
+      "department": "Outpatient/Consult",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 268775.01
+    },
+    {
+      "month": "2018-11",
+      "department": "Outpatient/Consult",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 342321.86
+    },
+    {
+      "month": "2023-04",
+      "department": "Outpatient/Consult",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 810923.44
+    },
+    {
+      "month": "2019-07",
+      "department": "Pharmacy",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 14874422.85
+    },
+    {
+      "month": "2023-12",
+      "department": "Pharmacy",
+      "payer_type": "Retainership/Other",
+      "action": "outlier replaced with local median",
+      "reason": "robust z = -49.6, 24.8x below local median",
+      "old": 109900.65,
+      "new": 2722998.89
+    },
+    {
+      "month": "2017-04",
+      "department": "Radiology/Imaging",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 637541.67
+    },
+    {
+      "month": "2021-05",
+      "department": "Radiology/Imaging",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 472647.02
+    },
+    {
+      "month": "2023-02",
+      "department": "Radiology/Imaging",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 768732.7
+    },
+    {
+      "month": "2019-09",
+      "department": "Surgery/Theatre",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 1797677.36
+    },
+    {
+      "month": "2023-06",
+      "department": "Surgery/Theatre",
+      "payer_type": "NHIA/HMO",
+      "action": "missing value filled",
+      "old": null,
+      "new": 2706810.18
+    },
+    {
+      "month": "2019-10",
+      "department": "Surgery/Theatre",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 7004136.13
+    },
+    {
+      "month": "2020-08",
+      "department": "Surgery/Theatre",
+      "payer_type": "Out-of-pocket",
+      "action": "missing value filled",
+      "old": null,
+      "new": 6732326.06
+    },
+    {
+      "month": "2016-02",
+      "department": "Surgery/Theatre",
+      "payer_type": "Retainership/Other",
+      "action": "missing value filled",
+      "old": null,
+      "new": 438067.75
+    }
+  ],
+  "months": 120,
+  "departments": [
+    "Emergency (A&E)",
+    "Inpatient/Wards",
+    "Laboratory",
+    "Maternity/O&G",
+    "Outpatient/Consult",
+    "Pharmacy",
+    "Radiology/Imaging",
+    "Surgery/Theatre"
+  ],
+  "first_month": "2016-01",
+  "last_month": "2025-12",
+  "rows_out": 960
+}

@@ -1,0 +1,10 @@
+series,model,MASE,baseline_MASE,beats_baseline
+Hospital total,XGBoost,0.7914,2.1158,True
+Emergency (A&E),Random Forest,1.0381,2.0711,True
+Inpatient/Wards,XGBoost,0.9485,2.1256,True
+Laboratory,XGBoost,1.1000,2.0022,True
+Maternity/O&G,XGBoost,0.9014,2.0396,True
+Outpatient/Consult,XGBoost,0.8948,2.0796,True
+Pharmacy,XGBoost,0.7988,1.9794,True
+Radiology/Imaging,XGBoost,0.9523,2.3833,True
+Surgery/Theatre,XGBoost,1.0648,2.2426,True

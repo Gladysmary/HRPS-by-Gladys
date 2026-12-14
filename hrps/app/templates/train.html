@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Train models{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Train or retrain the models</h1>
+  {% if datasets %}
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="dataset_id">Dataset</label>
+    <select id="dataset_id" name="dataset_id" required>
+      {% for d in datasets %}<option value="{{ d.id }}" {% if d.id == selected %}selected{% endif %}>{{ d.name }} ({{ d.first_month[:7] }} to {{ d.last_month[:7] }})</option>{% endfor %}
+    </select>
+    <p class="hint">Training tests five models on past data, picks the best one for each department and for the total, and makes 12-month forecasts. It takes a few minutes. When it succeeds, its forecasts replace the ones in use. If it fails, the current forecasts stay in use.</p>
+    <button type="submit">Start training</button>
+  </form>
+  {% else %}
+  <p>No datasets yet. <a href="{{ url_for('data.upload') }}">Upload one first</a>.</p>
+  {% endif %}
+</section>
+<section class="card">
+  <h2>Recent runs</h2>
+  <table class="data small">
+    <thead><tr><th>Run</th><th>Dataset</th><th>Started by</th><th>Status</th><th>Queued (UTC)</th><th>Time taken</th><th>Active</th></tr></thead>
+    <tbody>
+    {% for r in runs %}
+      <tr><td><a href="{{ url_for('data.run_status', run_id=r.id) }}">{{ r.id }}</a></td><td>{{ names.get(r.dataset_id, '') }}</td>
+          <td>{{ r.trigger.replace('_', ' ') }}</td><td>{{ r.status }}</td><td>{{ r.queued_at[:19].replace('T', ' ') }}</td>
+          <td>{{ r.duration_s|number(1) ~ ' s' if r.duration_s else '' }}</td><td>{% if r.is_active %}<strong>Yes</strong>{% endif %}</td></tr>
+    {% else %}
+      <tr><td colspan="7">No runs yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

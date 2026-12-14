@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Model performance{% endblock %}
+{% block content %}
+{% if not ds %}
+<section class="card narrow"><h1>Model performance</h1><p>There is no data yet.</p></section>
+{% else %}
+<form method="get" class="filters auto-submit">
+  <label for="dataset">Dataset</label>
+  <select id="dataset" name="dataset">
+    {% for d in datasets %}<option value="{{ d.id }}" {% if d.id == ds.id %}selected{% endif %}>{{ d.name }}</option>{% endfor %}
+  </select>
+  <button type="submit">Show</button>
+</form>
+<h1>Model performance <span class="muted">· {{ ds.name }}</span></h1>
+{% if not run %}
+<section class="card"><p>No trained models yet for this dataset.</p></section>
+{% else %}
+<p class="hint">Training run {{ run.id }}. Each model was tested {{ run.n_origins }} time(s) on 12 months it had not seen (rolling-origin backtesting).
+  <strong>MASE</strong> compares a model's error with that of the seasonal naive method (same month last year): below 1 means it does better. The model with the lowest MASE is chosen for each series.</p>
+{% for w in warnings %}<div class="flash info">{{ w }}</div>{% endfor %}
+
+<section class="card">
+  <h2>Chosen model per series, compared with the baseline</h2>
+  <table class="data">
+    <thead><tr><th>Series</th><th>Chosen model</th><th class="num">MASE</th><th class="num">Seasonal naive MASE</th><th>Beats the baseline?</th></tr></thead>
+    <tbody>
+    {% for s in selection %}
+      <tr><td>{{ s.series }}</td><td><strong>{{ s.model }}</strong></td><td class="num">{{ s.MASE|number(3) }}</td>
+          <td class="num">{{ s.baseline_MASE|number(3) }}</td><td>{{ 'Yes' if s.beats_baseline else 'No' }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>All models and series</h2>
+  <table class="data small">
+    <thead><tr><th>Series</th><th>Model</th><th class="num">MAE</th><th class="num">RMSE</th><th class="num">MAPE (%)</th><th class="num">MASE</th></tr></thead>
+    <tbody>
+    {% for s in series_order %}
+      {% for m in metrics.itertuples() if m.series == s %}
+      <tr class="{{ 'chosen' if m.is_selected else '' }}"><td>{{ s }}</td><td>{{ m.model }}{% if m.is_selected %} ✓ chosen{% endif %}</td>
+        <td class="num">{{ m.mae|money(ds.currency) }}</td><td class="num">{{ m.rmse|money(ds.currency) }}</td>
+        <td class="num">{{ m.mape|number(1) }}</td><td class="num">{{ m.mase|number(3) }}</td></tr>
+      {% endfor %}
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2>Making departments add up to the total (reconciliation)</h2>
+  <p class="hint">The chosen models' backtest forecasts were adjusted in four ways. The final forecasts use WLS (structural scaling).</p>
+  <table class="data small">
+    <thead><tr><th>Method</th><th class="num">Average MASE over all series</th></tr></thead>
+    <tbody>
+    {% for r in recon_summary %}<tr class="{{ 'chosen' if r.key == run.reconciliation_method else '' }}"><td>{{ r.method }}</td><td class="num">{{ r.MASE|number(3) }}</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  <table class="data small">
+    <thead><tr><th>Series</th>{% for key, label in method_labels.items() %}<th class="num">{{ label }} MASE</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for s in series_order %}
+      <tr><td>{{ s }}</td>
+      {% for key in method_labels %}{% for r in recon if r.series == s and r.method == key %}<td class="num">{{ r.MASE|number(3) }}</td>{% endfor %}{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
+{% endif %}
+{% endblock %}

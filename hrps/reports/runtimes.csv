@@ -1,0 +1,5 @@
+dataset,months,series,origins,cleaning_s,total_training_s,backtest_s,final_fit_s,backtest_Seasonal naive_s,backtest_Holt-Winters_s,backtest_SARIMA_s,backtest_Random Forest_s,backtest_XGBoost_s
+TH01,120,9,3,0.31,156.0,132.0,24.0,0.0,6.0,60.9,50.6,11.2
+TH01_raw,120,9,3,0.3,136.1,117.6,18.5,0.0,4.9,67.6,36.7,7.7
+MD_H09,120,10,3,0.09,130.9,107.3,23.6,0.0,5.3,57.9,36.7,7.0
+TH01_to_2024,108,9,3,0.27,121.4,88.3,33.1,0.0,4.4,47.3,30.1,5.9

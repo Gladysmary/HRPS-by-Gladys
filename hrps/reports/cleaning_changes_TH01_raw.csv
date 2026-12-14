@@ -1,0 +1,32 @@
+month,department,payer_type,action,old,new,reason
+2023-03,Emergency (A&E),NHIA/HMO,missing value filled,,1327557.33,
+2019-06,Emergency (A&E),Retainership/Other,missing value filled,,347830.45,
+2017-03,Inpatient/Wards,Out-of-pocket,missing value filled,,4745241.95,
+2024-12,Inpatient/Wards,Retainership/Other,missing value filled,,1477796.11,
+2016-03,Laboratory,NHIA/HMO,missing value filled,,1229782.61,
+2022-06,Laboratory,NHIA/HMO,missing value filled,,2656701.03,
+2020-12,Laboratory,Out-of-pocket,outlier replaced with local median,378051.66,9281043.64,"robust z = -33.2, 24.5x below local median"
+2018-03,Laboratory,Out-of-pocket,missing value filled,,7070986.45,
+2019-10,Laboratory,Out-of-pocket,missing value filled,,8861876.59,
+2020-08,Laboratory,Out-of-pocket,missing value filled,,8417785.88,
+2017-11,Laboratory,Retainership/Other,missing value filled,,521227.8,
+2016-05,Maternity/O&G,NHIA/HMO,outlier replaced with local median,35653.45,716553.31,"robust z = -41.5, 20.1x below local median"
+2016-07,Maternity/O&G,NHIA/HMO,outlier replaced with local median,7806970.0,727654.47,"robust z = 32.9, 10.7x above local median"
+2016-08,Maternity/O&G,NHIA/HMO,missing value filled,,767421.09,
+2021-07,Maternity/O&G,Out-of-pocket,missing value filled,,4985092.26,
+2017-08,Maternity/O&G,Retainership/Other,missing value filled,,323426.18,
+2017-06,Outpatient/Consult,Out-of-pocket,missing value filled,,3635826.48,
+2019-12,Outpatient/Consult,Out-of-pocket,missing value filled,,4150654.25,
+2016-03,Outpatient/Consult,Retainership/Other,missing value filled,,268775.01,
+2018-11,Outpatient/Consult,Retainership/Other,missing value filled,,342321.86,
+2023-04,Outpatient/Consult,Retainership/Other,missing value filled,,810923.44,
+2019-07,Pharmacy,Out-of-pocket,missing value filled,,14874422.85,
+2023-12,Pharmacy,Retainership/Other,outlier replaced with local median,109900.65,2722998.89,"robust z = -49.6, 24.8x below local median"
+2017-04,Radiology/Imaging,NHIA/HMO,missing value filled,,637541.67,
+2021-05,Radiology/Imaging,Retainership/Other,missing value filled,,472647.02,
+2023-02,Radiology/Imaging,Retainership/Other,missing value filled,,768732.7,
+2019-09,Surgery/Theatre,NHIA/HMO,missing value filled,,1797677.36,
+2023-06,Surgery/Theatre,NHIA/HMO,missing value filled,,2706810.18,
+2019-10,Surgery/Theatre,Out-of-pocket,missing value filled,,7004136.13,
+2020-08,Surgery/Theatre,Out-of-pocket,missing value filled,,6732326.06,
+2016-02,Surgery/Theatre,Retainership/Other,missing value filled,,438067.75,

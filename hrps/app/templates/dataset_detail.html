@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}{{ ds.name }}{% endblock %}
+{% block content %}
+<div class="pagehead">
+  <h1>{{ ds.name }}</h1>
+  {% if busy %}
+    <a class="button" href="{{ url_for('data.run_status', run_id=busy.id) }}">Training in progress – see status</a>
+  {% else %}
+  <form method="post" action="{{ url_for('data.train') }}" class="inline">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="dataset_id" value="{{ ds.id }}">
+    <button type="submit">Start training</button>
+  </form>
+  {% endif %}
+</div>
+<p>Currency: {{ ds.currency }} · {{ ds.n_months }} months ({{ ds.first_month[:7] }} to {{ ds.last_month[:7] }}) ·
+   {{ departments|length }} departments: {{ departments|join(', ') }} · file {{ ds.original_filename or '' }}</p>
+<section class="card">
+  <h2>Cleaning report of the upload</h2>
+  {% include "_cleaning_report.html" %}
+</section>
+<section class="card">
+  <h2>Training runs</h2>
+  <table class="data small">
+    <thead><tr><th>Run</th><th>Started by</th><th>Status</th><th>Queued (UTC)</th><th>Time taken</th><th>Data to</th><th>Active</th></tr></thead>
+    <tbody>
+    {% for r in runs %}
+      <tr><td><a href="{{ url_for('data.run_status', run_id=r.id) }}">{{ r.id }}</a></td><td>{{ r.trigger.replace('_', ' ') }}</td>
+          <td>{{ r.status }}</td><td>{{ r.queued_at[:19].replace('T', ' ') }}</td>
+          <td>{{ r.duration_s|number(1) ~ ' s' if r.duration_s else '' }}</td><td>{{ (r.data_last_month or '')[:7] }}</td>
+          <td>{% if r.is_active %}<strong>Yes</strong>{% endif %}</td></tr>
+    {% else %}
+      <tr><td colspan="7">Not trained yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

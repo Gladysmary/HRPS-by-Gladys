@@ -1,0 +1,16 @@
+# Real hospital data: never commit
+data/private/
+
+# Database, uploaded files and the secret key live in instance/
+instance/
+*.db
+*.sqlite
+*.sqlite3
+secret_key*
+*.key
+
+# Python / tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

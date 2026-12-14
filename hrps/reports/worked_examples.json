@@ -1,0 +1,291 @@
+{
+  "cleaning_example": {
+    "month": "2020-12",
+    "department": "Laboratory",
+    "payer_type": "Out-of-pocket",
+    "action": "outlier replaced with local median",
+    "reason": "robust z = -33.2, 24.5x below local median",
+    "old": 378051.66,
+    "new": 9281043.64
+  },
+  "cleaning_counts_TH01_raw": {
+    "rows_in": 2884,
+    "duplicates_removed": 4,
+    "values_filled": 27,
+    "outliers_replaced": 4
+  },
+  "seasonal_naive_total_jan2026": {
+    "jan2025_actual": 172750928.18
+  },
+  "feature_row_pharmacy_origin_dec2025_h1": {
+    "d1": -0.19671785425974164,
+    "d2": -0.1707934609128401,
+    "d3": -0.17388213465791935,
+    "d12": 0.19897232074546167,
+    "seas": 0.059899277776722215,
+    "roll3": 0.1262349875844926,
+    "roll12": 0.11711901548196835,
+    "tmonth": 1.0,
+    "tsin": 0.49999999999999994,
+    "tcos": 0.8660254037844387,
+    "h": 1.0,
+    "sid": 6.0,
+    "infl": 15.15,
+    "fx12": -0.06842619338423539
+  },
+  "pharmacy_dec2025_actual": 43966874.379999995,
+  "sarima_total_full_data": {
+    "order": [
+      1,
+      1,
+      1
+    ],
+    "aic": -212.1734731942139
+  },
+  "holt_winters_total_params": {
+    "smoothing_level": 0.9999999850988388,
+    "smoothing_trend": 0.0,
+    "smoothing_seasonal": 1.4900189324517284e-08,
+    "damping_trend": 0.995
+  },
+  "selection": [
+    {
+      "series": "Hospital total",
+      "model": "XGBoost",
+      "MASE": 0.7913694684066963,
+      "baseline_MASE": 2.1158304413879407,
+      "beats_baseline": true
+    },
+    {
+      "series": "Emergency (A&E)",
+      "model": "Random Forest",
+      "MASE": 1.038147727913355,
+      "baseline_MASE": 2.0711340673073324,
+      "beats_baseline": true
+    },
+    {
+      "series": "Inpatient/Wards",
+      "model": "XGBoost",
+      "MASE": 0.9484537592412237,
+      "baseline_MASE": 2.125608000670054,
+      "beats_baseline": true
+    },
+    {
+      "series": "Laboratory",
+      "model": "XGBoost",
+      "MASE": 1.100032146010459,
+      "baseline_MASE": 2.0022372821677568,
+      "beats_baseline": true
+    },
+    {
+      "series": "Maternity/O&G",
+      "model": "XGBoost",
+      "MASE": 0.9013948543228383,
+      "baseline_MASE": 2.0396174843716213,
+      "beats_baseline": true
+    },
+    {
+      "series": "Outpatient/Consult",
+      "model": "XGBoost",
+      "MASE": 0.8947596829768507,
+      "baseline_MASE": 2.0795642582692278,
+      "beats_baseline": true
+    },
+    {
+      "series": "Pharmacy",
+      "model": "XGBoost",
+      "MASE": 0.798806251914644,
+      "baseline_MASE": 1.9793608479601177,
+      "beats_baseline": true
+    },
+    {
+      "series": "Radiology/Imaging",
+      "model": "XGBoost",
+      "MASE": 0.9523074550092336,
+      "baseline_MASE": 2.38329815573984,
+      "beats_baseline": true
+    },
+    {
+      "series": "Surgery/Theatre",
+      "model": "XGBoost",
+      "MASE": 1.0648390072303344,
+      "baseline_MASE": 2.2426366219472658,
+      "beats_baseline": true
+    }
+  ],
+  "pharmacy_metrics": [
+    {
+      "model": "Seasonal naive",
+      "series": "Pharmacy",
+      "MAE": 7187673.354166666,
+      "RMSE": 8425701.301495748,
+      "MAPE": 17.001244404446243,
+      "MASE": 1.9793608479601177,
+      "selected": false
+    },
+    {
+      "model": "Holt-Winters",
+      "series": "Pharmacy",
+      "MAE": 4617688.05214385,
+      "RMSE": 5508891.872692807,
+      "MAPE": 10.98370191586627,
+      "MASE": 1.286186873198915,
+      "selected": false
+    },
+    {
+      "model": "SARIMA",
+      "series": "Pharmacy",
+      "MAE": 4816783.024546658,
+      "RMSE": 5820015.257898517,
+      "MAPE": 11.197348178308236,
+      "MASE": 1.3247820118877933,
+      "selected": false
+    },
+    {
+      "model": "Random Forest",
+      "series": "Pharmacy",
+      "MAE": 3379382.1546121887,
+      "RMSE": 4046682.8161962978,
+      "MAPE": 8.177745115981242,
+      "MASE": 0.9363390836748042,
+      "selected": false
+    },
+    {
+      "model": "XGBoost",
+      "series": "Pharmacy",
+      "MAE": 2852194.6795481965,
+      "RMSE": 3495985.086927904,
+      "MAPE": 7.2913203441649035,
+      "MASE": 0.798806251914644,
+      "selected": true
+    }
+  ],
+  "jan2026_base_vs_reconciled": {
+    "Hospital total": {
+      "base": 188670018.25763333,
+      "reconciled": 188615716.54131064,
+      "lower": 164762244.47912535,
+      "upper": 215922577.6442937
+    },
+    "Emergency (A&E)": {
+      "base": 11551177.063885698,
+      "reconciled": 11557964.778426029,
+      "lower": 9948172.985650344,
+      "upper": 13428249.590354672
+    },
+    "Inpatient/Wards": {
+      "base": 22807096.085959252,
+      "reconciled": 22813883.80049959,
+      "lower": 19485500.774916068,
+      "upper": 26710798.971751828
+    },
+    "Laboratory": {
+      "base": 26646004.858782265,
+      "reconciled": 26652792.573322598,
+      "lower": 22333737.387073513,
+      "upper": 31807097.02298704
+    },
+    "Maternity/O&G": {
+      "base": 19440439.888594493,
+      "reconciled": 19447227.60313482,
+      "lower": 16714221.624811321,
+      "upper": 22627117.788525674
+    },
+    "Outpatient/Consult": {
+      "base": 14278895.793503977,
+      "reconciled": 14285683.508044316,
+      "lower": 13009047.113613136,
+      "upper": 15687601.982658044
+    },
+    "Pharmacy": {
+      "base": 50609138.7225938,
+      "reconciled": 50615926.43713413,
+      "lower": 45575402.946294054,
+      "upper": 56213918.98845953
+    },
+    "Radiology/Imaging": {
+      "base": 16011354.845666602,
+      "reconciled": 16018142.560206939,
+      "lower": 13909824.11916405,
+      "upper": 18446019.797303725
+    },
+    "Surgery/Theatre": {
+      "base": 27217307.566001892,
+      "reconciled": 27224095.280542225,
+      "lower": 22920409.311419353,
+      "upper": 32335869.476588566
+    }
+  },
+  "sigmas": {
+    "Emergency (A&E)": [
+      0.11703017769741994,
+      0.1205462258367209,
+      0.1162624740699137
+    ],
+    "Hospital total": [
+      0.10549953745498228,
+      0.09055224301013405,
+      0.07311779817279256
+    ],
+    "Inpatient/Wards": [
+      0.12304826018720447,
+      0.08924396817067051,
+      0.1012885369968394
+    ],
+    "Laboratory": [
+      0.13794905555230416,
+      0.1240820923483401,
+      0.12149933300813667
+    ],
+    "Maternity/O&G": [
+      0.11816835900283257,
+      0.0936164000863033,
+      0.09605370973478812
+    ],
+    "Outpatient/Consult": [
+      0.0730437228962868,
+      0.1067738828567416,
+      0.10044169826046538
+    ],
+    "Pharmacy": [
+      0.08184934189846733,
+      0.08836147911050171,
+      0.09518731002076293
+    ],
+    "Radiology/Imaging": [
+      0.1101175313732123,
+      0.13834362731895086,
+      0.083416184918768
+    ],
+    "Surgery/Theatre": [
+      0.1342655174110615,
+      0.0988989452364733,
+      0.10794177610154983
+    ]
+  },
+  "q1_2026_total": {
+    "months": [
+      188615716.54,
+      191586247.34,
+      184395334.84
+    ],
+    "sum": 564597298.7236345
+  },
+  "backtest_origins_TH01": [
+    "Dec 2022",
+    "Dec 2023",
+    "Dec 2024"
+  ],
+  "warnings": {
+    "TH01": [],
+    "TH01_raw": [],
+    "MD_H09": [
+      "Currency is USD: Nigerian inflation and exchange-rate features were not used."
+    ]
+  },
+  "environment": {
+    "python": "3.14.0",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel"
+  }
+}

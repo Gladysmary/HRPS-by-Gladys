@@ -1,0 +1,19 @@
+scenario,series,months,alerts,coverage_pct
+normal_2025,Hospital total,12,8,33.3
+normal_2025,Emergency (A&E),12,8,33.3
+normal_2025,Inpatient/Wards,12,9,25.0
+normal_2025,Laboratory,12,7,41.7
+normal_2025,Maternity/O&G,12,6,50.0
+normal_2025,Outpatient/Consult,12,3,75.0
+normal_2025,Pharmacy,12,5,58.3
+normal_2025,Radiology/Imaging,12,6,50.0
+normal_2025,Surgery/Theatre,12,10,16.7
+shock_2025,Hospital total,12,8,33.3
+shock_2025,Emergency (A&E),12,8,33.3
+shock_2025,Inpatient/Wards,12,11,8.3
+shock_2025,Laboratory,12,7,41.7
+shock_2025,Maternity/O&G,12,6,50.0
+shock_2025,Outpatient/Consult,12,4,66.7
+shock_2025,Pharmacy,12,5,58.3
+shock_2025,Radiology/Imaging,12,6,50.0
+shock_2025,Surgery/Theatre,12,11,8.3

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Forecast report – {{ ds.name }}{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ url_for('static', filename='css/print.css') }}">{% endblock %}
+{% block content %}
+<div class="pagehead no-print">
+  <a href="{{ url_for('dashboard.dashboard', dataset=ds.id, period=period) }}">← Back to the dashboard</a>
+  <button type="button" id="print-button">Print</button>
+</div>
+<h1>Revenue forecast report</h1>
+<p>{{ ds.name }} · {{ PERIOD_LABELS[period] }} · currency {{ ds.currency }} · forecasts from training run {{ run.id if run else '–' }} · printed {{ generated }} by {{ current_user.full_name }}</p>
+<p class="hint">Forecast ranges are 80% ranges: actual revenue is expected to fall inside them about 8 times out of 10.</p>
+{% for s, rows in groups.items() %}
+<section class="print-block">
+  <h2>{{ s }}{% if rows %} <span class="muted">· model: {{ rows[0].model }}</span>{% endif %}</h2>
+  <table class="data small">
+    <thead><tr><th>Period</th><th class="num">Forecast</th><th class="num">Low (80%)</th><th class="num">High (80%)</th><th class="num">Actual so far</th><th>Type</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr><td>{{ r.period }}</td><td class="num">{{ r.forecast|money(ds.currency) }}</td><td class="num">{{ r.lower_80|money(ds.currency) }}</td>
+          <td class="num">{{ r.upper_80|money(ds.currency) }}</td><td class="num">{{ r.actual_part|money(ds.currency) if r.actual_part else '' }}</td>
+          <td>{{ STATUS_LABELS[r.status] }}</td></tr>
+    {% else %}
+      <tr><td colspan="6">No forecasts yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endfor %}
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/print.js') }}"></script>{% endblock %}

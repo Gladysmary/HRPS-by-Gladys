@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}New months added{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>New months added to {{ ds.name }}</h1>
+  <p>{{ report.months }} month(s) added ({{ report.first_month }} to {{ report.last_month }}).
+    {% if report.replaced_months %}Replaced: {{ report.replaced_months|join(', ') }}.{% endif %}</p>
+  <p>Retraining has started: <a class="button" href="{{ url_for('data.run_status', run_id=run_id) }}">See training status</a></p>
+</section>
+<section class="card">
+  <h2>Alerts</h2>
+  {% if report.previous_run_id %}
+  <p>{{ alerts|length }} of {{ report.alerts_compared }} new values fell outside the 80% range of the forecasts in use (run {{ report.previous_run_id }}).</p>
+  {% if alerts %}<p><a href="{{ url_for('alerts.alerts', dataset=ds.id) }}">See the alerts</a></p>{% endif %}
+  <p class="hint">An 80% range is expected to miss about 1 month in 5, so an alert means <em>check this</em>, not <em>this is an error</em>.</p>
+  {% else %}
+  <p>There was no forecast in use for this dataset, so no comparison was made.</p>
+  {% endif %}
+</section>
+<section class="card">
+  <h2>Cleaning report for the new rows</h2>
+  {% include "_cleaning_report.html" %}
+</section>
+{% endblock %}

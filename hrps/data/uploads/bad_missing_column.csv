@@ -1,0 +1,961 @@
+date,department
+2016-01-01,Emergency (A&E)
+2016-01-01,Inpatient/Wards
+2016-01-01,Laboratory
+2016-01-01,Maternity/O&G
+2016-01-01,Outpatient/Consult
+2016-01-01,Pharmacy
+2016-01-01,Radiology/Imaging
+2016-01-01,Surgery/Theatre
+2016-02-01,Emergency (A&E)
+2016-02-01,Inpatient/Wards
+2016-02-01,Laboratory
+2016-02-01,Maternity/O&G
+2016-02-01,Outpatient/Consult
+2016-02-01,Pharmacy
+2016-02-01,Radiology/Imaging
+2016-02-01,Surgery/Theatre
+2016-03-01,Emergency (A&E)
+2016-03-01,Inpatient/Wards
+2016-03-01,Laboratory
+2016-03-01,Maternity/O&G
+2016-03-01,Outpatient/Consult
+2016-03-01,Pharmacy
+2016-03-01,Radiology/Imaging
+2016-03-01,Surgery/Theatre
+2016-04-01,Emergency (A&E)
+2016-04-01,Inpatient/Wards
+2016-04-01,Laboratory
+2016-04-01,Maternity/O&G
+2016-04-01,Outpatient/Consult
+2016-04-01,Pharmacy
+2016-04-01,Radiology/Imaging
+2016-04-01,Surgery/Theatre
+2016-05-01,Emergency (A&E)
+2016-05-01,Inpatient/Wards
+2016-05-01,Laboratory
+2016-05-01,Maternity/O&G
+2016-05-01,Outpatient/Consult
+2016-05-01,Pharmacy
+2016-05-01,Radiology/Imaging
+2016-05-01,Surgery/Theatre
+2016-06-01,Emergency (A&E)
+2016-06-01,Inpatient/Wards
+2016-06-01,Laboratory
+2016-06-01,Maternity/O&G
+2016-06-01,Outpatient/Consult
+2016-06-01,Pharmacy
+2016-06-01,Radiology/Imaging
+2016-06-01,Surgery/Theatre
+2016-07-01,Emergency (A&E)
+2016-07-01,Inpatient/Wards
+2016-07-01,Laboratory
+2016-07-01,Maternity/O&G
+2016-07-01,Outpatient/Consult
+2016-07-01,Pharmacy
+2016-07-01,Radiology/Imaging
+2016-07-01,Surgery/Theatre
+2016-08-01,Emergency (A&E)
+2016-08-01,Inpatient/Wards
+2016-08-01,Laboratory
+2016-08-01,Maternity/O&G
+2016-08-01,Outpatient/Consult
+2016-08-01,Pharmacy
+2016-08-01,Radiology/Imaging
+2016-08-01,Surgery/Theatre
+2016-09-01,Emergency (A&E)
+2016-09-01,Inpatient/Wards
+2016-09-01,Laboratory
+2016-09-01,Maternity/O&G
+2016-09-01,Outpatient/Consult
+2016-09-01,Pharmacy
+2016-09-01,Radiology/Imaging
+2016-09-01,Surgery/Theatre
+2016-10-01,Emergency (A&E)
+2016-10-01,Inpatient/Wards
+2016-10-01,Laboratory
+2016-10-01,Maternity/O&G
+2016-10-01,Outpatient/Consult
+2016-10-01,Pharmacy
+2016-10-01,Radiology/Imaging
+2016-10-01,Surgery/Theatre
+2016-11-01,Emergency (A&E)
+2016-11-01,Inpatient/Wards
+2016-11-01,Laboratory
+2016-11-01,Maternity/O&G
+2016-11-01,Outpatient/Consult
+2016-11-01,Pharmacy
+2016-11-01,Radiology/Imaging
+2016-11-01,Surgery/Theatre
+2016-12-01,Emergency (A&E)
+2016-12-01,Inpatient/Wards
+2016-12-01,Laboratory
+2016-12-01,Maternity/O&G
+2016-12-01,Outpatient/Consult
+2016-12-01,Pharmacy
+2016-12-01,Radiology/Imaging
+2016-12-01,Surgery/Theatre
+2017-01-01,Emergency (A&E)
+2017-01-01,Inpatient/Wards
+2017-01-01,Laboratory
+2017-01-01,Maternity/O&G
+2017-01-01,Outpatient/Consult
+2017-01-01,Pharmacy
+2017-01-01,Radiology/Imaging
+2017-01-01,Surgery/Theatre
+2017-02-01,Emergency (A&E)
+2017-02-01,Inpatient/Wards
+2017-02-01,Laboratory
+2017-02-01,Maternity/O&G
+2017-02-01,Outpatient/Consult
+2017-02-01,Pharmacy
+2017-02-01,Radiology/Imaging
+2017-02-01,Surgery/Theatre
+2017-03-01,Emergency (A&E)
+2017-03-01,Inpatient/Wards
+2017-03-01,Laboratory
+2017-03-01,Maternity/O&G
+2017-03-01,Outpatient/Consult
+2017-03-01,Pharmacy
+2017-03-01,Radiology/Imaging
+2017-03-01,Surgery/Theatre
+2017-04-01,Emergency (A&E)
+2017-04-01,Inpatient/Wards
+2017-04-01,Laboratory
+2017-04-01,Maternity/O&G
+2017-04-01,Outpatient/Consult
+2017-04-01,Pharmacy
+2017-04-01,Radiology/Imaging
+2017-04-01,Surgery/Theatre
+2017-05-01,Emergency (A&E)
+2017-05-01,Inpatient/Wards
+2017-05-01,Laboratory
+2017-05-01,Maternity/O&G
+2017-05-01,Outpatient/Consult
+2017-05-01,Pharmacy
+2017-05-01,Radiology/Imaging
+2017-05-01,Surgery/Theatre
+2017-06-01,Emergency (A&E)
+2017-06-01,Inpatient/Wards
+2017-06-01,Laboratory
+2017-06-01,Maternity/O&G
+2017-06-01,Outpatient/Consult
+2017-06-01,Pharmacy
+2017-06-01,Radiology/Imaging
+2017-06-01,Surgery/Theatre
+2017-07-01,Emergency (A&E)
+2017-07-01,Inpatient/Wards
+2017-07-01,Laboratory
+2017-07-01,Maternity/O&G
+2017-07-01,Outpatient/Consult
+2017-07-01,Pharmacy
+2017-07-01,Radiology/Imaging
+2017-07-01,Surgery/Theatre
+2017-08-01,Emergency (A&E)
+2017-08-01,Inpatient/Wards
+2017-08-01,Laboratory
+2017-08-01,Maternity/O&G
+2017-08-01,Outpatient/Consult
+2017-08-01,Pharmacy
+2017-08-01,Radiology/Imaging
+2017-08-01,Surgery/Theatre
+2017-09-01,Emergency (A&E)
+2017-09-01,Inpatient/Wards
+2017-09-01,Laboratory
+2017-09-01,Maternity/O&G
+2017-09-01,Outpatient/Consult
+2017-09-01,Pharmacy
+2017-09-01,Radiology/Imaging
+2017-09-01,Surgery/Theatre
+2017-10-01,Emergency (A&E)
+2017-10-01,Inpatient/Wards
+2017-10-01,Laboratory
+2017-10-01,Maternity/O&G
+2017-10-01,Outpatient/Consult
+2017-10-01,Pharmacy
+2017-10-01,Radiology/Imaging
+2017-10-01,Surgery/Theatre
+2017-11-01,Emergency (A&E)
+2017-11-01,Inpatient/Wards
+2017-11-01,Laboratory
+2017-11-01,Maternity/O&G
+2017-11-01,Outpatient/Consult
+2017-11-01,Pharmacy
+2017-11-01,Radiology/Imaging
+2017-11-01,Surgery/Theatre
+2017-12-01,Emergency (A&E)
+2017-12-01,Inpatient/Wards
+2017-12-01,Laboratory
+2017-12-01,Maternity/O&G
+2017-12-01,Outpatient/Consult
+2017-12-01,Pharmacy
+2017-12-01,Radiology/Imaging
+2017-12-01,Surgery/Theatre
+2018-01-01,Emergency (A&E)
+2018-01-01,Inpatient/Wards
+2018-01-01,Laboratory
+2018-01-01,Maternity/O&G
+2018-01-01,Outpatient/Consult
+2018-01-01,Pharmacy
+2018-01-01,Radiology/Imaging
+2018-01-01,Surgery/Theatre
+2018-02-01,Emergency (A&E)
+2018-02-01,Inpatient/Wards
+2018-02-01,Laboratory
+2018-02-01,Maternity/O&G
+2018-02-01,Outpatient/Consult
+2018-02-01,Pharmacy
+2018-02-01,Radiology/Imaging
+2018-02-01,Surgery/Theatre
+2018-03-01,Emergency (A&E)
+2018-03-01,Inpatient/Wards
+2018-03-01,Laboratory
+2018-03-01,Maternity/O&G
+2018-03-01,Outpatient/Consult
+2018-03-01,Pharmacy
+2018-03-01,Radiology/Imaging
+2018-03-01,Surgery/Theatre
+2018-04-01,Emergency (A&E)
+2018-04-01,Inpatient/Wards
+2018-04-01,Laboratory
+2018-04-01,Maternity/O&G
+2018-04-01,Outpatient/Consult
+2018-04-01,Pharmacy
+2018-04-01,Radiology/Imaging
+2018-04-01,Surgery/Theatre
+2018-05-01,Emergency (A&E)
+2018-05-01,Inpatient/Wards
+2018-05-01,Laboratory
+2018-05-01,Maternity/O&G
+2018-05-01,Outpatient/Consult
+2018-05-01,Pharmacy
+2018-05-01,Radiology/Imaging
+2018-05-01,Surgery/Theatre
+2018-06-01,Emergency (A&E)
+2018-06-01,Inpatient/Wards
+2018-06-01,Laboratory
+2018-06-01,Maternity/O&G
+2018-06-01,Outpatient/Consult
+2018-06-01,Pharmacy
+2018-06-01,Radiology/Imaging
+2018-06-01,Surgery/Theatre
+2018-07-01,Emergency (A&E)
+2018-07-01,Inpatient/Wards
+2018-07-01,Laboratory
+2018-07-01,Maternity/O&G
+2018-07-01,Outpatient/Consult
+2018-07-01,Pharmacy
+2018-07-01,Radiology/Imaging
+2018-07-01,Surgery/Theatre
+2018-08-01,Emergency (A&E)
+2018-08-01,Inpatient/Wards
+2018-08-01,Laboratory
+2018-08-01,Maternity/O&G
+2018-08-01,Outpatient/Consult
+2018-08-01,Pharmacy
+2018-08-01,Radiology/Imaging
+2018-08-01,Surgery/Theatre
+2018-09-01,Emergency (A&E)
+2018-09-01,Inpatient/Wards
+2018-09-01,Laboratory
+2018-09-01,Maternity/O&G
+2018-09-01,Outpatient/Consult
+2018-09-01,Pharmacy
+2018-09-01,Radiology/Imaging
+2018-09-01,Surgery/Theatre
+2018-10-01,Emergency (A&E)
+2018-10-01,Inpatient/Wards
+2018-10-01,Laboratory
+2018-10-01,Maternity/O&G
+2018-10-01,Outpatient/Consult
+2018-10-01,Pharmacy
+2018-10-01,Radiology/Imaging
+2018-10-01,Surgery/Theatre
+2018-11-01,Emergency (A&E)
+2018-11-01,Inpatient/Wards
+2018-11-01,Laboratory
+2018-11-01,Maternity/O&G
+2018-11-01,Outpatient/Consult
+2018-11-01,Pharmacy
+2018-11-01,Radiology/Imaging
+2018-11-01,Surgery/Theatre
+2018-12-01,Emergency (A&E)
+2018-12-01,Inpatient/Wards
+2018-12-01,Laboratory
+2018-12-01,Maternity/O&G
+2018-12-01,Outpatient/Consult
+2018-12-01,Pharmacy
+2018-12-01,Radiology/Imaging
+2018-12-01,Surgery/Theatre
+2019-01-01,Emergency (A&E)
+2019-01-01,Inpatient/Wards
+2019-01-01,Laboratory
+2019-01-01,Maternity/O&G
+2019-01-01,Outpatient/Consult
+2019-01-01,Pharmacy
+2019-01-01,Radiology/Imaging
+2019-01-01,Surgery/Theatre
+2019-02-01,Emergency (A&E)
+2019-02-01,Inpatient/Wards
+2019-02-01,Laboratory
+2019-02-01,Maternity/O&G
+2019-02-01,Outpatient/Consult
+2019-02-01,Pharmacy
+2019-02-01,Radiology/Imaging
+2019-02-01,Surgery/Theatre
+2019-03-01,Emergency (A&E)
+2019-03-01,Inpatient/Wards
+2019-03-01,Laboratory
+2019-03-01,Maternity/O&G
+2019-03-01,Outpatient/Consult
+2019-03-01,Pharmacy
+2019-03-01,Radiology/Imaging
+2019-03-01,Surgery/Theatre
+2019-04-01,Emergency (A&E)
+2019-04-01,Inpatient/Wards
+2019-04-01,Laboratory
+2019-04-01,Maternity/O&G
+2019-04-01,Outpatient/Consult
+2019-04-01,Pharmacy
+2019-04-01,Radiology/Imaging
+2019-04-01,Surgery/Theatre
+2019-05-01,Emergency (A&E)
+2019-05-01,Inpatient/Wards
+2019-05-01,Laboratory
+2019-05-01,Maternity/O&G
+2019-05-01,Outpatient/Consult
+2019-05-01,Pharmacy
+2019-05-01,Radiology/Imaging
+2019-05-01,Surgery/Theatre
+2019-06-01,Emergency (A&E)
+2019-06-01,Inpatient/Wards
+2019-06-01,Laboratory
+2019-06-01,Maternity/O&G
+2019-06-01,Outpatient/Consult
+2019-06-01,Pharmacy
+2019-06-01,Radiology/Imaging
+2019-06-01,Surgery/Theatre
+2019-07-01,Emergency (A&E)
+2019-07-01,Inpatient/Wards
+2019-07-01,Laboratory
+2019-07-01,Maternity/O&G
+2019-07-01,Outpatient/Consult
+2019-07-01,Pharmacy
+2019-07-01,Radiology/Imaging
+2019-07-01,Surgery/Theatre
+2019-08-01,Emergency (A&E)
+2019-08-01,Inpatient/Wards
+2019-08-01,Laboratory
+2019-08-01,Maternity/O&G
+2019-08-01,Outpatient/Consult
+2019-08-01,Pharmacy
+2019-08-01,Radiology/Imaging
+2019-08-01,Surgery/Theatre
+2019-09-01,Emergency (A&E)
+2019-09-01,Inpatient/Wards
+2019-09-01,Laboratory
+2019-09-01,Maternity/O&G
+2019-09-01,Outpatient/Consult
+2019-09-01,Pharmacy
+2019-09-01,Radiology/Imaging
+2019-09-01,Surgery/Theatre
+2019-10-01,Emergency (A&E)
+2019-10-01,Inpatient/Wards
+2019-10-01,Laboratory
+2019-10-01,Maternity/O&G
+2019-10-01,Outpatient/Consult
+2019-10-01,Pharmacy
+2019-10-01,Radiology/Imaging
+2019-10-01,Surgery/Theatre
+2019-11-01,Emergency (A&E)
+2019-11-01,Inpatient/Wards
+2019-11-01,Laboratory
+2019-11-01,Maternity/O&G
+2019-11-01,Outpatient/Consult
+2019-11-01,Pharmacy
+2019-11-01,Radiology/Imaging
+2019-11-01,Surgery/Theatre
+2019-12-01,Emergency (A&E)
+2019-12-01,Inpatient/Wards
+2019-12-01,Laboratory
+2019-12-01,Maternity/O&G
+2019-12-01,Outpatient/Consult
+2019-12-01,Pharmacy
+2019-12-01,Radiology/Imaging
+2019-12-01,Surgery/Theatre
+2020-01-01,Emergency (A&E)
+2020-01-01,Inpatient/Wards
+2020-01-01,Laboratory
+2020-01-01,Maternity/O&G
+2020-01-01,Outpatient/Consult
+2020-01-01,Pharmacy
+2020-01-01,Radiology/Imaging
+2020-01-01,Surgery/Theatre
+2020-02-01,Emergency (A&E)
+2020-02-01,Inpatient/Wards
+2020-02-01,Laboratory
+2020-02-01,Maternity/O&G
+2020-02-01,Outpatient/Consult
+2020-02-01,Pharmacy
+2020-02-01,Radiology/Imaging
+2020-02-01,Surgery/Theatre
+2020-03-01,Emergency (A&E)
+2020-03-01,Inpatient/Wards
+2020-03-01,Laboratory
+2020-03-01,Maternity/O&G
+2020-03-01,Outpatient/Consult
+2020-03-01,Pharmacy
+2020-03-01,Radiology/Imaging
+2020-03-01,Surgery/Theatre
+2020-04-01,Emergency (A&E)
+2020-04-01,Inpatient/Wards
+2020-04-01,Laboratory
+2020-04-01,Maternity/O&G
+2020-04-01,Outpatient/Consult
+2020-04-01,Pharmacy
+2020-04-01,Radiology/Imaging
+2020-04-01,Surgery/Theatre
+2020-05-01,Emergency (A&E)
+2020-05-01,Inpatient/Wards
+2020-05-01,Laboratory
+2020-05-01,Maternity/O&G
+2020-05-01,Outpatient/Consult
+2020-05-01,Pharmacy
+2020-05-01,Radiology/Imaging
+2020-05-01,Surgery/Theatre
+2020-06-01,Emergency (A&E)
+2020-06-01,Inpatient/Wards
+2020-06-01,Laboratory
+2020-06-01,Maternity/O&G
+2020-06-01,Outpatient/Consult
+2020-06-01,Pharmacy
+2020-06-01,Radiology/Imaging
+2020-06-01,Surgery/Theatre
+2020-07-01,Emergency (A&E)
+2020-07-01,Inpatient/Wards
+2020-07-01,Laboratory
+2020-07-01,Maternity/O&G
+2020-07-01,Outpatient/Consult
+2020-07-01,Pharmacy
+2020-07-01,Radiology/Imaging
+2020-07-01,Surgery/Theatre
+2020-08-01,Emergency (A&E)
+2020-08-01,Inpatient/Wards
+2020-08-01,Laboratory
+2020-08-01,Maternity/O&G
+2020-08-01,Outpatient/Consult
+2020-08-01,Pharmacy
+2020-08-01,Radiology/Imaging
+2020-08-01,Surgery/Theatre
+2020-09-01,Emergency (A&E)
+2020-09-01,Inpatient/Wards
+2020-09-01,Laboratory
+2020-09-01,Maternity/O&G
+2020-09-01,Outpatient/Consult
+2020-09-01,Pharmacy
+2020-09-01,Radiology/Imaging
+2020-09-01,Surgery/Theatre
+2020-10-01,Emergency (A&E)
+2020-10-01,Inpatient/Wards
+2020-10-01,Laboratory
+2020-10-01,Maternity/O&G
+2020-10-01,Outpatient/Consult
+2020-10-01,Pharmacy
+2020-10-01,Radiology/Imaging
+2020-10-01,Surgery/Theatre
+2020-11-01,Emergency (A&E)
+2020-11-01,Inpatient/Wards
+2020-11-01,Laboratory
+2020-11-01,Maternity/O&G
+2020-11-01,Outpatient/Consult
+2020-11-01,Pharmacy
+2020-11-01,Radiology/Imaging
+2020-11-01,Surgery/Theatre
+2020-12-01,Emergency (A&E)
+2020-12-01,Inpatient/Wards
+2020-12-01,Laboratory
+2020-12-01,Maternity/O&G
+2020-12-01,Outpatient/Consult
+2020-12-01,Pharmacy
+2020-12-01,Radiology/Imaging
+2020-12-01,Surgery/Theatre
+2021-01-01,Emergency (A&E)
+2021-01-01,Inpatient/Wards
+2021-01-01,Laboratory
+2021-01-01,Maternity/O&G
+2021-01-01,Outpatient/Consult
+2021-01-01,Pharmacy
+2021-01-01,Radiology/Imaging
+2021-01-01,Surgery/Theatre
+2021-02-01,Emergency (A&E)
+2021-02-01,Inpatient/Wards
+2021-02-01,Laboratory
+2021-02-01,Maternity/O&G
+2021-02-01,Outpatient/Consult
+2021-02-01,Pharmacy
+2021-02-01,Radiology/Imaging
+2021-02-01,Surgery/Theatre
+2021-03-01,Emergency (A&E)
+2021-03-01,Inpatient/Wards
+2021-03-01,Laboratory
+2021-03-01,Maternity/O&G
+2021-03-01,Outpatient/Consult
+2021-03-01,Pharmacy
+2021-03-01,Radiology/Imaging
+2021-03-01,Surgery/Theatre
+2021-04-01,Emergency (A&E)
+2021-04-01,Inpatient/Wards
+2021-04-01,Laboratory
+2021-04-01,Maternity/O&G
+2021-04-01,Outpatient/Consult
+2021-04-01,Pharmacy
+2021-04-01,Radiology/Imaging
+2021-04-01,Surgery/Theatre
+2021-05-01,Emergency (A&E)
+2021-05-01,Inpatient/Wards
+2021-05-01,Laboratory
+2021-05-01,Maternity/O&G
+2021-05-01,Outpatient/Consult
+2021-05-01,Pharmacy
+2021-05-01,Radiology/Imaging
+2021-05-01,Surgery/Theatre
+2021-06-01,Emergency (A&E)
+2021-06-01,Inpatient/Wards
+2021-06-01,Laboratory
+2021-06-01,Maternity/O&G
+2021-06-01,Outpatient/Consult
+2021-06-01,Pharmacy
+2021-06-01,Radiology/Imaging
+2021-06-01,Surgery/Theatre
+2021-07-01,Emergency (A&E)
+2021-07-01,Inpatient/Wards
+2021-07-01,Laboratory
+2021-07-01,Maternity/O&G
+2021-07-01,Outpatient/Consult
+2021-07-01,Pharmacy
+2021-07-01,Radiology/Imaging
+2021-07-01,Surgery/Theatre
+2021-08-01,Emergency (A&E)
+2021-08-01,Inpatient/Wards
+2021-08-01,Laboratory
+2021-08-01,Maternity/O&G
+2021-08-01,Outpatient/Consult
+2021-08-01,Pharmacy
+2021-08-01,Radiology/Imaging
+2021-08-01,Surgery/Theatre
+2021-09-01,Emergency (A&E)
+2021-09-01,Inpatient/Wards
+2021-09-01,Laboratory
+2021-09-01,Maternity/O&G
+2021-09-01,Outpatient/Consult
+2021-09-01,Pharmacy
+2021-09-01,Radiology/Imaging
+2021-09-01,Surgery/Theatre
+2021-10-01,Emergency (A&E)
+2021-10-01,Inpatient/Wards
+2021-10-01,Laboratory
+2021-10-01,Maternity/O&G
+2021-10-01,Outpatient/Consult
+2021-10-01,Pharmacy
+2021-10-01,Radiology/Imaging
+2021-10-01,Surgery/Theatre
+2021-11-01,Emergency (A&E)
+2021-11-01,Inpatient/Wards
+2021-11-01,Laboratory
+2021-11-01,Maternity/O&G
+2021-11-01,Outpatient/Consult
+2021-11-01,Pharmacy
+2021-11-01,Radiology/Imaging
+2021-11-01,Surgery/Theatre
+2021-12-01,Emergency (A&E)
+2021-12-01,Inpatient/Wards
+2021-12-01,Laboratory
+2021-12-01,Maternity/O&G
+2021-12-01,Outpatient/Consult
+2021-12-01,Pharmacy
+2021-12-01,Radiology/Imaging
+2021-12-01,Surgery/Theatre
+2022-01-01,Emergency (A&E)
+2022-01-01,Inpatient/Wards
+2022-01-01,Laboratory
+2022-01-01,Maternity/O&G
+2022-01-01,Outpatient/Consult
+2022-01-01,Pharmacy
+2022-01-01,Radiology/Imaging
+2022-01-01,Surgery/Theatre
+2022-02-01,Emergency (A&E)
+2022-02-01,Inpatient/Wards
+2022-02-01,Laboratory
+2022-02-01,Maternity/O&G
+2022-02-01,Outpatient/Consult
+2022-02-01,Pharmacy
+2022-02-01,Radiology/Imaging
+2022-02-01,Surgery/Theatre
+2022-03-01,Emergency (A&E)
+2022-03-01,Inpatient/Wards
+2022-03-01,Laboratory
+2022-03-01,Maternity/O&G
+2022-03-01,Outpatient/Consult
+2022-03-01,Pharmacy
+2022-03-01,Radiology/Imaging
+2022-03-01,Surgery/Theatre
+2022-04-01,Emergency (A&E)
+2022-04-01,Inpatient/Wards
+2022-04-01,Laboratory
+2022-04-01,Maternity/O&G
+2022-04-01,Outpatient/Consult
+2022-04-01,Pharmacy
+2022-04-01,Radiology/Imaging
+2022-04-01,Surgery/Theatre
+2022-05-01,Emergency (A&E)
+2022-05-01,Inpatient/Wards
+2022-05-01,Laboratory
+2022-05-01,Maternity/O&G
+2022-05-01,Outpatient/Consult
+2022-05-01,Pharmacy
+2022-05-01,Radiology/Imaging
+2022-05-01,Surgery/Theatre
+2022-06-01,Emergency (A&E)
+2022-06-01,Inpatient/Wards
+2022-06-01,Laboratory
+2022-06-01,Maternity/O&G
+2022-06-01,Outpatient/Consult
+2022-06-01,Pharmacy
+2022-06-01,Radiology/Imaging
+2022-06-01,Surgery/Theatre
+2022-07-01,Emergency (A&E)
+2022-07-01,Inpatient/Wards
+2022-07-01,Laboratory
+2022-07-01,Maternity/O&G
+2022-07-01,Outpatient/Consult
+2022-07-01,Pharmacy
+2022-07-01,Radiology/Imaging
+2022-07-01,Surgery/Theatre
+2022-08-01,Emergency (A&E)
+2022-08-01,Inpatient/Wards
+2022-08-01,Laboratory
+2022-08-01,Maternity/O&G
+2022-08-01,Outpatient/Consult
+2022-08-01,Pharmacy
+2022-08-01,Radiology/Imaging
+2022-08-01,Surgery/Theatre
+2022-09-01,Emergency (A&E)
+2022-09-01,Inpatient/Wards
+2022-09-01,Laboratory
+2022-09-01,Maternity/O&G
+2022-09-01,Outpatient/Consult
+2022-09-01,Pharmacy
+2022-09-01,Radiology/Imaging
+2022-09-01,Surgery/Theatre
+2022-10-01,Emergency (A&E)
+2022-10-01,Inpatient/Wards
+2022-10-01,Laboratory
+2022-10-01,Maternity/O&G
+2022-10-01,Outpatient/Consult
+2022-10-01,Pharmacy
+2022-10-01,Radiology/Imaging
+2022-10-01,Surgery/Theatre
+2022-11-01,Emergency (A&E)
+2022-11-01,Inpatient/Wards
+2022-11-01,Laboratory
+2022-11-01,Maternity/O&G
+2022-11-01,Outpatient/Consult
+2022-11-01,Pharmacy
+2022-11-01,Radiology/Imaging
+2022-11-01,Surgery/Theatre
+2022-12-01,Emergency (A&E)
+2022-12-01,Inpatient/Wards
+2022-12-01,Laboratory
+2022-12-01,Maternity/O&G
+2022-12-01,Outpatient/Consult
+2022-12-01,Pharmacy
+2022-12-01,Radiology/Imaging
+2022-12-01,Surgery/Theatre
+2023-01-01,Emergency (A&E)
+2023-01-01,Inpatient/Wards
+2023-01-01,Laboratory
+2023-01-01,Maternity/O&G
+2023-01-01,Outpatient/Consult
+2023-01-01,Pharmacy
+2023-01-01,Radiology/Imaging
+2023-01-01,Surgery/Theatre
+2023-02-01,Emergency (A&E)
+2023-02-01,Inpatient/Wards
+2023-02-01,Laboratory
+2023-02-01,Maternity/O&G
+2023-02-01,Outpatient/Consult
+2023-02-01,Pharmacy
+2023-02-01,Radiology/Imaging
+2023-02-01,Surgery/Theatre
+2023-03-01,Emergency (A&E)
+2023-03-01,Inpatient/Wards
+2023-03-01,Laboratory
+2023-03-01,Maternity/O&G
+2023-03-01,Outpatient/Consult
+2023-03-01,Pharmacy
+2023-03-01,Radiology/Imaging
+2023-03-01,Surgery/Theatre
+2023-04-01,Emergency (A&E)
+2023-04-01,Inpatient/Wards
+2023-04-01,Laboratory
+2023-04-01,Maternity/O&G
+2023-04-01,Outpatient/Consult
+2023-04-01,Pharmacy
+2023-04-01,Radiology/Imaging
+2023-04-01,Surgery/Theatre
+2023-05-01,Emergency (A&E)
+2023-05-01,Inpatient/Wards
+2023-05-01,Laboratory
+2023-05-01,Maternity/O&G
+2023-05-01,Outpatient/Consult
+2023-05-01,Pharmacy
+2023-05-01,Radiology/Imaging
+2023-05-01,Surgery/Theatre
+2023-06-01,Emergency (A&E)
+2023-06-01,Inpatient/Wards
+2023-06-01,Laboratory
+2023-06-01,Maternity/O&G
+2023-06-01,Outpatient/Consult
+2023-06-01,Pharmacy
+2023-06-01,Radiology/Imaging
+2023-06-01,Surgery/Theatre
+2023-07-01,Emergency (A&E)
+2023-07-01,Inpatient/Wards
+2023-07-01,Laboratory
+2023-07-01,Maternity/O&G
+2023-07-01,Outpatient/Consult
+2023-07-01,Pharmacy
+2023-07-01,Radiology/Imaging
+2023-07-01,Surgery/Theatre
+2023-08-01,Emergency (A&E)
+2023-08-01,Inpatient/Wards
+2023-08-01,Laboratory
+2023-08-01,Maternity/O&G
+2023-08-01,Outpatient/Consult
+2023-08-01,Pharmacy
+2023-08-01,Radiology/Imaging
+2023-08-01,Surgery/Theatre
+2023-09-01,Emergency (A&E)
+2023-09-01,Inpatient/Wards
+2023-09-01,Laboratory
+2023-09-01,Maternity/O&G
+2023-09-01,Outpatient/Consult
+2023-09-01,Pharmacy
+2023-09-01,Radiology/Imaging
+2023-09-01,Surgery/Theatre
+2023-10-01,Emergency (A&E)
+2023-10-01,Inpatient/Wards
+2023-10-01,Laboratory
+2023-10-01,Maternity/O&G
+2023-10-01,Outpatient/Consult
+2023-10-01,Pharmacy
+2023-10-01,Radiology/Imaging
+2023-10-01,Surgery/Theatre
+2023-11-01,Emergency (A&E)
+2023-11-01,Inpatient/Wards
+2023-11-01,Laboratory
+2023-11-01,Maternity/O&G
+2023-11-01,Outpatient/Consult
+2023-11-01,Pharmacy
+2023-11-01,Radiology/Imaging
+2023-11-01,Surgery/Theatre
+2023-12-01,Emergency (A&E)
+2023-12-01,Inpatient/Wards
+2023-12-01,Laboratory
+2023-12-01,Maternity/O&G
+2023-12-01,Outpatient/Consult
+2023-12-01,Pharmacy
+2023-12-01,Radiology/Imaging
+2023-12-01,Surgery/Theatre
+2024-01-01,Emergency (A&E)
+2024-01-01,Inpatient/Wards
+2024-01-01,Laboratory
+2024-01-01,Maternity/O&G
+2024-01-01,Outpatient/Consult
+2024-01-01,Pharmacy
+2024-01-01,Radiology/Imaging
+2024-01-01,Surgery/Theatre
+2024-02-01,Emergency (A&E)
+2024-02-01,Inpatient/Wards
+2024-02-01,Laboratory
+2024-02-01,Maternity/O&G
+2024-02-01,Outpatient/Consult
+2024-02-01,Pharmacy
+2024-02-01,Radiology/Imaging
+2024-02-01,Surgery/Theatre
+2024-03-01,Emergency (A&E)
+2024-03-01,Inpatient/Wards
+2024-03-01,Laboratory
+2024-03-01,Maternity/O&G
+2024-03-01,Outpatient/Consult
+2024-03-01,Pharmacy
+2024-03-01,Radiology/Imaging
+2024-03-01,Surgery/Theatre
+2024-04-01,Emergency (A&E)
+2024-04-01,Inpatient/Wards
+2024-04-01,Laboratory
+2024-04-01,Maternity/O&G
+2024-04-01,Outpatient/Consult
+2024-04-01,Pharmacy
+2024-04-01,Radiology/Imaging
+2024-04-01,Surgery/Theatre
+2024-05-01,Emergency (A&E)
+2024-05-01,Inpatient/Wards
+2024-05-01,Laboratory
+2024-05-01,Maternity/O&G
+2024-05-01,Outpatient/Consult
+2024-05-01,Pharmacy
+2024-05-01,Radiology/Imaging
+2024-05-01,Surgery/Theatre
+2024-06-01,Emergency (A&E)
+2024-06-01,Inpatient/Wards
+2024-06-01,Laboratory
+2024-06-01,Maternity/O&G
+2024-06-01,Outpatient/Consult
+2024-06-01,Pharmacy
+2024-06-01,Radiology/Imaging
+2024-06-01,Surgery/Theatre
+2024-07-01,Emergency (A&E)
+2024-07-01,Inpatient/Wards
+2024-07-01,Laboratory
+2024-07-01,Maternity/O&G
+2024-07-01,Outpatient/Consult
+2024-07-01,Pharmacy
+2024-07-01,Radiology/Imaging
+2024-07-01,Surgery/Theatre
+2024-08-01,Emergency (A&E)
+2024-08-01,Inpatient/Wards
+2024-08-01,Laboratory
+2024-08-01,Maternity/O&G
+2024-08-01,Outpatient/Consult
+2024-08-01,Pharmacy
+2024-08-01,Radiology/Imaging
+2024-08-01,Surgery/Theatre
+2024-09-01,Emergency (A&E)
+2024-09-01,Inpatient/Wards
+2024-09-01,Laboratory
+2024-09-01,Maternity/O&G
+2024-09-01,Outpatient/Consult
+2024-09-01,Pharmacy
+2024-09-01,Radiology/Imaging
+2024-09-01,Surgery/Theatre
+2024-10-01,Emergency (A&E)
+2024-10-01,Inpatient/Wards
+2024-10-01,Laboratory
+2024-10-01,Maternity/O&G
+2024-10-01,Outpatient/Consult
+2024-10-01,Pharmacy
+2024-10-01,Radiology/Imaging
+2024-10-01,Surgery/Theatre
+2024-11-01,Emergency (A&E)
+2024-11-01,Inpatient/Wards
+2024-11-01,Laboratory
+2024-11-01,Maternity/O&G
+2024-11-01,Outpatient/Consult
+2024-11-01,Pharmacy
+2024-11-01,Radiology/Imaging
+2024-11-01,Surgery/Theatre
+2024-12-01,Emergency (A&E)
+2024-12-01,Inpatient/Wards
+2024-12-01,Laboratory
+2024-12-01,Maternity/O&G
+2024-12-01,Outpatient/Consult
+2024-12-01,Pharmacy
+2024-12-01,Radiology/Imaging
+2024-12-01,Surgery/Theatre
+2025-01-01,Emergency (A&E)
+2025-01-01,Inpatient/Wards
+2025-01-01,Laboratory
+2025-01-01,Maternity/O&G
+2025-01-01,Outpatient/Consult
+2025-01-01,Pharmacy
+2025-01-01,Radiology/Imaging
+2025-01-01,Surgery/Theatre
+2025-02-01,Emergency (A&E)
+2025-02-01,Inpatient/Wards
+2025-02-01,Laboratory
+2025-02-01,Maternity/O&G
+2025-02-01,Outpatient/Consult
+2025-02-01,Pharmacy
+2025-02-01,Radiology/Imaging
+2025-02-01,Surgery/Theatre
+2025-03-01,Emergency (A&E)
+2025-03-01,Inpatient/Wards
+2025-03-01,Laboratory
+2025-03-01,Maternity/O&G
+2025-03-01,Outpatient/Consult
+2025-03-01,Pharmacy
+2025-03-01,Radiology/Imaging
+2025-03-01,Surgery/Theatre
+2025-04-01,Emergency (A&E)
+2025-04-01,Inpatient/Wards
+2025-04-01,Laboratory
+2025-04-01,Maternity/O&G
+2025-04-01,Outpatient/Consult
+2025-04-01,Pharmacy
+2025-04-01,Radiology/Imaging
+2025-04-01,Surgery/Theatre
+2025-05-01,Emergency (A&E)
+2025-05-01,Inpatient/Wards
+2025-05-01,Laboratory
+2025-05-01,Maternity/O&G
+2025-05-01,Outpatient/Consult
+2025-05-01,Pharmacy
+2025-05-01,Radiology/Imaging
+2025-05-01,Surgery/Theatre
+2025-06-01,Emergency (A&E)
+2025-06-01,Inpatient/Wards
+2025-06-01,Laboratory
+2025-06-01,Maternity/O&G
+2025-06-01,Outpatient/Consult
+2025-06-01,Pharmacy
+2025-06-01,Radiology/Imaging
+2025-06-01,Surgery/Theatre
+2025-07-01,Emergency (A&E)
+2025-07-01,Inpatient/Wards
+2025-07-01,Laboratory
+2025-07-01,Maternity/O&G
+2025-07-01,Outpatient/Consult
+2025-07-01,Pharmacy
+2025-07-01,Radiology/Imaging
+2025-07-01,Surgery/Theatre
+2025-08-01,Emergency (A&E)
+2025-08-01,Inpatient/Wards
+2025-08-01,Laboratory
+2025-08-01,Maternity/O&G
+2025-08-01,Outpatient/Consult
+2025-08-01,Pharmacy
+2025-08-01,Radiology/Imaging
+2025-08-01,Surgery/Theatre
+2025-09-01,Emergency (A&E)
+2025-09-01,Inpatient/Wards
+2025-09-01,Laboratory
+2025-09-01,Maternity/O&G
+2025-09-01,Outpatient/Consult
+2025-09-01,Pharmacy
+2025-09-01,Radiology/Imaging
+2025-09-01,Surgery/Theatre
+2025-10-01,Emergency (A&E)
+2025-10-01,Inpatient/Wards
+2025-10-01,Laboratory
+2025-10-01,Maternity/O&G
+2025-10-01,Outpatient/Consult
+2025-10-01,Pharmacy
+2025-10-01,Radiology/Imaging
+2025-10-01,Surgery/Theatre
+2025-11-01,Emergency (A&E)
+2025-11-01,Inpatient/Wards
+2025-11-01,Laboratory
+2025-11-01,Maternity/O&G
+2025-11-01,Outpatient/Consult
+2025-11-01,Pharmacy
+2025-11-01,Radiology/Imaging
+2025-11-01,Surgery/Theatre
+2025-12-01,Emergency (A&E)
+2025-12-01,Inpatient/Wards
+2025-12-01,Laboratory
+2025-12-01,Maternity/O&G
+2025-12-01,Outpatient/Consult
+2025-12-01,Pharmacy
+2025-12-01,Radiology/Imaging
+2025-12-01,Surgery/Theatre

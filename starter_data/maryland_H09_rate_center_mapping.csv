@@ -1,0 +1,42 @@
+rate_center,department,revenue,center_name
+ADM,Other Services,201304245.96,Admission Services
+ANS,Surgery/Theatre,677572356.82,Anesthesiology
+AUD,Other Services,19773640.2,Audiology
+CAT,Radiology/Imaging,358290421.27,CAT Scanner
+CDS,Pharmacy,4211494090.9,Drugs
+CL,Outpatient/Consult,1007202270.97,Clinic Services
+DEL,Maternity/O&G,350717394.2,Labor and Delivery Services
+EEG,Laboratory,139751457.19,Electroencephalography
+EKG,Laboratory,149350196.49,Electrocardiography
+EMG,Emergency (A&E),972733396.65,Emergency Services
+IRC,Surgery/Theatre,659171679.75,Interventional Radiology/Cardiology
+LAB,Laboratory,2537130268.69,Laboratory Services
+LEU,Other Services,23352118.53,Leukopheresis
+MIS,Inpatient/Wards,1035979105.78,Medical Surgical Intensive Care
+MRI,Radiology/Imaging,338207087.66,Magnetic Resonance Imaging
+MSG,Inpatient/Wards,3629843343.14,Medical Surgical Acute
+MSS,Other Services,2806293394.7,Medical Surgical Supplies
+NEO,Maternity/O&G,394833028.13,Neonatal Intensive Care
+NUC,Radiology/Imaging,260669225.87,Nuclear Medicine
+NUR,Maternity/O&G,26115531.72,Newborn Nursery
+OA,Other Services,431161592.11,Organ Acquisition
+OBS,Maternity/O&G,114820590.23,Obstetrics Acute
+OBV,Emergency (A&E),288594677.66,Observation
+OCL,Outpatient/Consult,200110274.89000002,Oncology Clinic
+ONC,Inpatient/Wards,733038942.69,Oncology
+OR,Surgery/Theatre,2310765159.66,Operating Room
+ORC,Surgery/Theatre,62982612.63,Operating Room Clinic
+OTH,Other Services,146069802.63,Occupational Therapy
+PDC,Outpatient/Consult,32981991.23,Psychiatric Day and Night Care Services
+PED,Inpatient/Wards,541236563.78,Pediatrics Acute
+PIC,Inpatient/Wards,320103137.95,Pediatric Intensive Care
+PSY,Inpatient/Wards,557546969.28,Psychiatric Acute
+PTH,Other Services,182012679.25,Physical Therapy
+PUL,Other Services,30438503.46,Pulmonary Function Testing
+RAD,Radiology/Imaging,885006562.22,Radiology - Diagnostic
+RAT,Radiology/Imaging,455509228.16,Radiology - Therapeutic
+RDL,Other Services,104873468.28,Renal Dialysis
+RES,Other Services,425553636.15,Respiratory Therapy
+RHB,Inpatient/Wards,102378924.61,Rehabilitation
+SDS,Surgery/Theatre,329957153.04,Same Day Surgery
+STH,Other Services,105733326.26,Speech Language Pathology

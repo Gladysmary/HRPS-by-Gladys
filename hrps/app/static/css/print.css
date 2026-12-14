@@ -1,0 +1,7 @@
+@media print {
+  .topbar, .foot, .no-print, .flash { display: none; }
+  body { background: #fff; font-size: 11pt; }
+  main { padding: 0; max-width: none; }
+  .print-block { break-inside: avoid; margin-bottom: 1rem; }
+  table.data th, table.data td { padding: 2pt 4pt; }
+}

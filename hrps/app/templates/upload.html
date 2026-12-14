@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Upload data{% endblock %}
+{% block content %}
+<section class="card">
+  <h1>Upload revenue data</h1>
+  {% if errors %}
+  <div class="flash error">
+    <strong>The file was not accepted:</strong>
+    <ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul>
+    <a href="{{ url_for('data.template') }}">Download the template (CSV)</a> to see the expected format.
+  </div>
+  {% endif %}
+  <form method="post" enctype="multipart/form-data">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="name">Dataset name</label>
+    <input id="name" name="name" required maxlength="100" value="{{ form.name or '' }}" placeholder="e.g. Teaching hospital 2016-2025">
+    <label for="currency">Currency of the revenue figures</label>
+    <select id="currency" name="currency" required>
+      {% for c in currencies %}<option value="{{ c }}" {% if form.currency == c %}selected{% endif %}>{{ 'Naira (₦)' if c == 'NGN' else 'US dollars ($)' }}</option>{% endfor %}
+    </select>
+    <label for="file">CSV file (at most 10 MB)</label>
+    <input id="file" name="file" type="file" accept=".csv,text/csv" required>
+    <button type="submit">Upload and clean</button>
+  </form>
+</section>
+<section class="card">
+  <h2>File format</h2>
+  <table class="data small">
+    <thead><tr><th>Column</th><th>Required</th><th>Format</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>date</td><td>Yes</td><td>Any recognisable date; converted to the month</td><td>2025-01-01</td></tr>
+      <tr><td>department</td><td>Yes</td><td>Text</td><td>Pharmacy</td></tr>
+      <tr><td>revenue</td><td>Yes</td><td>Number, no currency sign</td><td>38542000</td></tr>
+      <tr><td>payer_type</td><td>No</td><td>Text</td><td>Out-of-pocket</td></tr>
+    </tbody>
+  </table>
+  <p class="hint">At least 36 months are needed so that yearly patterns can be learned and tested. Any number of departments, with any names, can be used.
+    <a href="{{ url_for('data.template') }}">Download the template</a>.</p>
+</section>
+{% endblock %}

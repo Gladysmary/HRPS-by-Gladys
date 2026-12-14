@@ -1,0 +1,27 @@
+== TH01 (TH01_upload.csv, NGN)
+Training on 120 months x 9 series (Jan 2016 - Dec 2025)
+  backtest origin 1: train to Dec 2022, test Jan 2023-Dec 2023
+  backtest origin 2: train to Dec 2023, test Jan 2024-Dec 2024
+  backtest origin 3: train to Dec 2024, test Jan 2025-Dec 2025
+Finished in 156.0 s (backtest 132.0 s, final fit 24.0 s)
+== TH01_raw (TH01_raw_upload.csv, NGN)
+Training on 120 months x 9 series (Jan 2016 - Dec 2025)
+  backtest origin 1: train to Dec 2022, test Jan 2023-Dec 2023
+  backtest origin 2: train to Dec 2023, test Jan 2024-Dec 2024
+  backtest origin 3: train to Dec 2024, test Jan 2025-Dec 2025
+Finished in 136.1 s (backtest 117.6 s, final fit 18.5 s)
+== MD_H09 (MD_H09_upload.csv, USD)
+Training on 120 months x 10 series (Jul 2016 - Jun 2026)
+  backtest origin 1: train to Jun 2023, test Jul 2023-Jun 2024
+  backtest origin 2: train to Jun 2024, test Jul 2024-Jun 2025
+  backtest origin 3: train to Jun 2025, test Jul 2025-Jun 2026
+Finished in 130.9 s (backtest 107.3 s, final fit 23.6 s)
+== Add-new-months demo: TH01 trained to Dec 2024
+Training on 108 months x 9 series (Jan 2016 - Dec 2024)
+  backtest origin 1: train to Dec 2021, test Jan 2022-Dec 2022
+  backtest origin 2: train to Dec 2022, test Jan 2023-Dec 2023
+  backtest origin 3: train to Dec 2023, test Jan 2024-Dec 2024
+Finished in 121.4 s (backtest 88.3 s, final fit 33.1 s)
+  normal_2025: {'scenario': 'normal_2025', 'file': 'TH01_new_months_2025.csv', 'comparisons': 108, 'alerts': 62, 'above': 62, 'below': 0, 'coverage_pct': 42.6, 'outliers_in_new_rows': 0}
+  shock_2025: {'scenario': 'shock_2025', 'file': 'TH01_new_months_2025_shock.csv', 'comparisons': 108, 'alerts': 66, 'above': 50, 'below': 16, 'coverage_pct': 38.9, 'outliers_in_new_rows': 0}
+All done in 560 s. Results in C:\Users\hp\OneDrive\Desktop\claude_code_pack\hrps\reports

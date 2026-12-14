@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Training run {{ run.id }}{% endblock %}
+{% block content %}
+<section class="card narrow" id="run-status" data-url="{{ url_for('data.run_status_json', run_id=run.id) }}">
+  <h1>Training run {{ run.id }}</h1>
+  <p>Dataset: <strong>{{ ds.name }}</strong></p>
+  <p>Status: <strong id="status-text" class="status-{{ run.status }}">{{ run.status }}</strong></p>
+  <p id="status-detail" class="hint">
+    {% if run.status in ('queued', 'running') %}This page updates by itself. Training usually takes a few minutes.{% endif %}
+    {% if run.status == 'succeeded' %}Finished in {{ run.duration_s|number(1) }} s. These forecasts are now in use.{% endif %}
+  </p>
+  <p id="status-error" class="flash error {% if run.status != 'failed' %}hidden{% endif %}">{{ run.error_message or '' }}
+    <br>The forecasts that were in use before stay in use.</p>
+  <p id="status-link" class="{% if run.status != 'succeeded' %}hidden{% endif %}">
+    <a class="button" href="{{ url_for('dashboard.dashboard', dataset=ds.id) }}">Open the dashboard</a>
+    {% if can('view_performance') %}<a href="{{ url_for('performance.performance', dataset=ds.id) }}">See model performance</a>{% endif %}
+  </p>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/run_status.js') }}"></script>{% endblock %}
