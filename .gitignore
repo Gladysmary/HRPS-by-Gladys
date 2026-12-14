@@ -1,0 +1,16 @@
+# Real hospital data must never be committed (privacy rule in CLAUDE_CODE_PROMPT.md).
+data/private/*
+!data/private/.keep
+hrps/data/private/*
+!hrps/data/private/.gitkeep
+
+# Local secrets, databases and environments
+instance/
+*.db
+*.sqlite*
+secret_key*
+*.key
+.env
+.venv/
+__pycache__/
+.pytest_cache/
