@@ -1,1 +1,64 @@
 Training the starting dataset (TH01 to Dec 2024)...
+127.0.0.1 - - [14/Dec/2026 14:36:11] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:11] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:11] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:11] "GET /favicon.ico HTTP/1.1" 404 -
+  saved 01_login.png
+127.0.0.1 - - [14/Dec/2026 14:36:13] "POST /login HTTP/1.1" 401 -
+127.0.0.1 - - [14/Dec/2026 14:36:13] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:13] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 02_login_failed.png
+127.0.0.1 - - [14/Dec/2026 14:36:14] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:14] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:14] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:15] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:15] "GET /dashboard HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:15] "GET /account/password HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:15] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:15] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 03_first_login_change_password.png
+127.0.0.1 - - [14/Dec/2026 14:36:16] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:16] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:16] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /static/js/chart.umd.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /api/chart?dataset=1&series=Hospital+total&period=M HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:17] "GET /upload HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:18] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:18] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 10_fm_upload_form.png
+127.0.0.1 - - [14/Dec/2026 14:36:18] "POST /upload HTTP/1.1" 400 -
+127.0.0.1 - - [14/Dec/2026 14:36:19] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:19] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 11_fm_upload_rejected_24_months.png
+127.0.0.1 - - [14/Dec/2026 14:36:19] "GET /upload HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:19] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:19] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:20] "POST /upload HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:20] "GET /datasets/2 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:20] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:20] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 12_fm_upload_cleaning_report.png
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /upload HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "POST /upload HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /datasets/3 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:21] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:22] "POST /train HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:36:22] "GET /runs/2 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:22] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:22] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:36:22] "GET /static/js/run_status.js HTTP/1.1" 200 -
+  saved 13_fm_training_status_running.png
+127.0.0.1 - - [14/Dec/2026 14:36:24] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:28] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:31] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:34] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:37] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:36:41] "GET /runs/2/status.json HTTP/1.1" 200 -
