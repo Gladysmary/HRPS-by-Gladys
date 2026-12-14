@@ -30,7 +30,7 @@
         data: {
           labels: d.labels,
           datasets: [
-            { label: "80% range (high)", data: d.upper, borderWidth: 0, pointRadius: 0,
+            { label: "80% range", data: d.upper, borderWidth: 0, pointRadius: 0,
               backgroundColor: "rgba(37, 99, 235, 0.15)", fill: "+1", spanGaps: false },
             { label: "80% range (low)", data: d.lower, borderWidth: 0, pointRadius: 0, fill: false },
             { label: "Actual revenue", data: d.actual, borderColor: "#111827", backgroundColor: "#111827",
@@ -47,7 +47,9 @@
           plugins: {
             legend: { labels: { filter: function (item) { return item.text !== "80% range (low)"; } } },
             tooltip: { callbacks: { label: function (c) {
-              return c.raw === null ? null : c.dataset.label + ": " + money(c.raw, d.currency);
+              if (c.raw === null) { return null; }
+              var name = c.datasetIndex === 0 ? "80% range (high)" : c.dataset.label;
+              return name + ": " + money(c.raw, d.currency);
             } } }
           },
           scales: { y: { ticks: { callback: function (v) { return money(v, d.currency); } } } }

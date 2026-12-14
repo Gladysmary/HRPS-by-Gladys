@@ -1,0 +1,7 @@
+http://127.0.0.1:50397/login: Failed to load resource: the server responded with a status of 404 (NOT FOUND)
+http://127.0.0.1:50397/login: Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)
+http://127.0.0.1:50397/upload: Failed to load resource: the server responded with a status of 400 (BAD REQUEST)
+http://127.0.0.1:50397/dashboard?dataset=1&series=Hospital%20total: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+http://127.0.0.1:50397/export.csv?dataset=1&series=Laboratory: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+http://127.0.0.1:50397/performance?dataset=1: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+http://127.0.0.1:50397/dashboard: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)

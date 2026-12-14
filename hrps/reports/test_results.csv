@@ -1,0 +1,140 @@
+﻿Test ID,Requirement,Description,Expected,Actual,Pass/Fail,Test function,Time (s)
+T001,FR6,Database schema,Exactly the seven tables of Table 3.8,As expected,Pass,test_database::test_seven_tables,0.23
+T002,NFR1,Password storage,Salted hash; plain password nowhere in the database,As expected,Pass,test_database::test_password_stored_as_salted_hash,3.07
+T003,FR2,Head of Department without a department,Rejected by the database,As expected,Pass,test_database::test_head_of_department_needs_department,0.58
+T004,FR2,Duplicate username (different case),Rejected,As expected,Pass,test_database::test_usernames_unique_case_insensitive,0.1
+T005,SEC,SQL-injection text in a database lookup,Treated as plain text; no match,As expected,Pass,test_database::test_sql_injection_string_is_just_data,0.1
+T006,FR6,Store and read back a dataset,"Records, currency and cleaning report stored unchanged",As expected,Pass,test_database::test_dataset_round_trip,0.83
+T007,FR6,revenue_records keys and checks,Duplicate key and revenue <= 0 rejected,As expected,Pass,test_database::test_revenue_records_primary_key_and_positive,0.78
+T008,"FR8, NFR4",Successful training run,Becomes the active run with metrics and forecasts,As expected,Pass,test_database::test_successful_run_becomes_active,7.06
+T009,NFR4,Training run that fails,Marked failed with a message; previous forecasts stay active,As expected,Pass,test_database::test_failed_run_keeps_previous_active_run,3.7
+T010,NFR4,Failure while saving results,Nothing saved; previous run stays active,As expected,Pass,test_database::test_failure_while_saving_rolls_back,8.39
+T011,NFR4,Active-run rules in the database,Only one active run; only a succeeded run can be active,As expected,Pass,test_database::test_only_one_active_run_and_only_if_succeeded,0.34
+T012,FR13,Editing or deleting audit entries,Refused by the database,As expected,Pass,test_database::test_audit_log_cannot_be_changed_or_deleted,0.04
+T013,"FR15, FR16",Add new months (database level),"Rows stored, alerts stored and logged, retraining queued, duplicates rejected",As expected,Pass,test_database::test_add_new_months_stores_rows_alerts_and_queues_run,14.61
+T014,FR3,Demo upload files for TH01/FMC01/PVT01 are in the template format [TH01],"120 months, totals equal the clean starter data",As expected,Pass,test_demo_uploads::test_hospital_uploads_match_clean_data[TH01],2.81
+T015,FR3,Demo upload files for TH01/FMC01/PVT01 are in the template format [FMC01],"120 months, totals equal the clean starter data",As expected,Pass,test_demo_uploads::test_hospital_uploads_match_clean_data[FMC01],0.04
+T016,FR3,Demo upload files for TH01/FMC01/PVT01 are in the template format [PVT01],"120 months, totals equal the clean starter data",As expected,Pass,test_demo_uploads::test_hospital_uploads_match_clean_data[PVT01],0.05
+T017,FR5,TH01_raw upload keeps the planted problems,Missing values and duplicate rows present,As expected,Pass,test_demo_uploads::test_raw_upload_keeps_planted_problems,0.02
+T018,FR15,Files to Dec 2024 + 2025 months equal the full TH01 file,Row counts and totals add up,As expected,Pass,test_demo_uploads::test_split_files_add_up_to_full_upload,0.05
+T019,FR16,Artificial shock file,"Pharmacy and total x0.65 in Mar-Apr 2025, other months unchanged",As expected,Pass,test_demo_uploads::test_shock_file_cuts_pharmacy_and_total_by_35_percent,0.03
+T020,FR3,Made-up hospital file,"5 new department names, 48 months, positive revenue",As expected,Pass,test_demo_uploads::test_demo_hospital_has_five_new_departments,0.01
+T021,FR3,Maryland MD-H09 upload file,"9 departments, Jul 2016 - Jun 2026",As expected,Pass,test_demo_uploads::test_maryland_upload,0.03
+T022,FR4,Bad test files contain exactly their defect,Missing column / 3 bad dates / 3 text revenues / 24 months,As expected,Pass,test_demo_uploads::test_bad_files_have_their_defect,0.08
+T023,FR4,Invalid uploads are rejected [bad_missing_column.csv-Missing required column],Rejected with a clear message naming the problem,As expected,Pass,test_engine::test_bad_files_are_rejected_with_clear_message[bad_missing_column.csv-Missing required column],0.02
+T024,FR4,Invalid uploads are rejected [bad_invalid_dates.csv-could not be read],Rejected with a clear message naming the problem,As expected,Pass,test_engine::test_bad_files_are_rejected_with_clear_message[bad_invalid_dates.csv-could not be read],0.03
+T025,FR4,Invalid uploads are rejected [bad_non_numeric_revenue.csv-not numbers],Rejected with a clear message naming the problem,As expected,Pass,test_engine::test_bad_files_are_rejected_with_clear_message[bad_non_numeric_revenue.csv-not numbers],0.04
+T026,FR4,Invalid uploads are rejected [bad_only_24_months.csv-at least 36],Rejected with a clear message naming the problem,As expected,Pass,test_engine::test_bad_files_are_rejected_with_clear_message[bad_only_24_months.csv-at least 36],0.02
+T027,FR4,Valid uploads pass validation [TH01_upload.csv],Accepted,As expected,Pass,test_engine::test_good_files_pass_validation[TH01_upload.csv],0.05
+T028,FR4,Valid uploads pass validation [MD_H09_upload.csv],Accepted,As expected,Pass,test_engine::test_good_files_pass_validation[MD_H09_upload.csv],0.03
+T029,FR4,Valid uploads pass validation [Demo_Hospital_5_depts.csv],Accepted,As expected,Pass,test_engine::test_good_files_pass_validation[Demo_Hospital_5_depts.csv],0.01
+T030,FR4,Valid uploads pass validation [TH01_raw_upload.csv],Accepted,As expected,Pass,test_engine::test_good_files_pass_validation[TH01_raw_upload.csv],0.03
+T031,FR4,"Column-name aliases (Month, dept, revenue_ngn)","Mapped to date, department, revenue",As expected,Pass,test_engine::test_column_aliases_are_accepted,0.01
+T032,SEC,File with too many columns,Rejected,As expected,Pass,test_engine::test_too_many_columns_rejected,0.01
+T033,FR4,Department named like the hospital total,Rejected,As expected,Pass,test_engine::test_reserved_total_name_rejected,0.02
+T034,FR5,Cleaning acceptance test on TH01_raw,"All 4 planted TH01 errors found, no false positives; duplicates removed; gaps filled",As expected,Pass,test_engine::test_cleaning_acceptance_TH01_raw,0.48
+T035,FR5,Cleaning on the full raw file (3 hospitals),"All 6 planted errors found, no false positives",As expected,Pass,test_engine::test_cleaning_finds_all_six_planted_outliers_in_full_raw_file,1.08
+T036,FR5,"Genuine shocks (COVID 2020, strike 2021, 2023) are kept",Not flagged; cleaned totals within 3% of true values,As expected,Pass,test_engine::test_genuine_shocks_survive_cleaning,0.21
+T037,FR5,Zero and negative revenue,Treated as errors and replaced,As expected,Pass,test_engine::test_zero_and_negative_values_are_errors,0.06
+T038,FR5,A missing month,Inserted and filled for every department,As expected,Pass,test_engine::test_missing_month_is_inserted_and_filled,0.06
+T039,FR8,Final forecasts for TH01 (all five models),"12 months x every series, positive, no missing values",As expected,Pass,test_engine::test_forecast_shape_and_positivity,113.4
+T040,FR8,Coherence of reconciled forecasts,Departments sum to the total within 0.01%,As expected,Pass,test_engine::test_reconciled_forecasts_are_coherent,0.01
+T041,FR8,80% forecast ranges,lower < forecast < upper for every month and series,As expected,Pass,test_engine::test_ranges_contain_point_forecast,0.0
+T042,"FR7, NFR5",Backtesting and model selection,"3 origins, 5 models, lowest MASE chosen, baseline comparison reported",As expected,Pass,test_engine::test_backtest_selection_and_baseline_comparison,0.01
+T043,NFR2,"Full training time, TH01 (120 months x 9 series)",Under 300 seconds,As expected,Pass,test_engine::test_training_time_under_5_minutes,0.0
+T044,FR8,"Bottom-up, OLS and WLS on a hand-worked example",Coherent; values equal the hand calculation,As expected,Pass,test_engine::test_reconciliation_methods_on_small_example,0.01
+T045,FR7,"Rolling origins for 120, 48 and 36 months",Last test month = last data month; >= 24 training months,As expected,Pass,test_engine::test_backtest_origins,0.0
+T046,FR9,Quarterly/annual views with partly past periods,Sums correct; labelled projection / incomplete,As expected,Pass,test_engine::test_temporal_sums_and_projection,0.03
+T047,FR9,Temporal views of the TH01 forecasts,Quarterly and annual totals equal the monthly total,As expected,Pass,test_engine::test_temporal_views_of_real_run_add_up,0.11
+T048,"FR7, FR8",Any hospital: made-up 5-department hospital,Trains and forecasts all 6 series,As expected,Pass,test_engine::test_five_department_made_up_hospital_trains,33.71
+T049,FR7,Exogenous features for USD data and for months past the macro files,Dropped for USD; last value carried forward with a warning,As expected,Pass,test_engine::test_macro_features_dropped_for_usd_and_carried_forward_past_end,0.03
+T050,FR15,Append the 2025 months (engine),120 months afterwards; totals equal the full file,As expected,Pass,test_engine::test_append_new_months,14.22
+T051,FR15,Months that already exist,Rejected unless replacing is confirmed,As expected,Pass,test_engine::test_append_rejects_existing_months_unless_confirmed,0.1
+T052,FR15,New months with an unknown department,Rejected,As expected,Pass,test_engine::test_append_rejects_unknown_department,0.01
+T053,FR15,Outlier in new months (checked against history),Detected and replaced,As expected,Pass,test_engine::test_append_detects_outlier_in_new_rows,0.1
+T054,FR16,Shock file vs forecasts made in Dec 2024 (engine),"Alerts below the range for Pharmacy and total, Mar-Apr 2025",As expected,Pass,test_engine::test_shock_file_raises_alerts_for_pharmacy_and_total,0.1
+T055,FR16,Normal 2025 months vs forecasts made in Dec 2024 (engine),"All alerts above the range, starting Jan 2025 (see Limitation L1)",As expected,Pass,test_engine::test_normal_file_alerts_are_the_january_2025_price_step,0.09
+T056,"NFR1, SEC",Passwords in the database,Only scrypt/pbkdf2 hashes; no plain text,As expected,Pass,test_security::test_no_plain_text_passwords_in_database,1.48
+T057,SEC,Log-in error messages,Same message for unknown user and wrong password,As expected,Pass,test_security::test_same_error_for_unknown_user_and_wrong_password,1.18
+T058,SEC,5 failed log-ins in a row,Account locked 15 minutes; failures and lock-out logged,As expected,Pass,test_security::test_lockout_after_five_failures,2.16
+T059,FR13,Audit of log-ins,Success and failure logged with time and IP,As expected,Pass,test_security::test_failed_and_successful_logins_are_audited_with_ip,1.2
+T060,SEC,SQL-injection strings in the log-in form,Log-in refused; tables intact,As expected,Pass,test_security::test_sql_injection_in_login,1.64
+T061,SEC,SQL-injection string as dataset name / in a URL,Stored as text; bad id gives 404,As expected,Pass,test_security::test_sql_injection_in_forms_is_stored_as_text,1.16
+T062,"FR14, SEC",Password policy and first log-in,Must change password; weak passwords refused,As expected,Pass,test_security::test_password_policy_and_first_login_change,2.11
+T063,SEC,Session cookie,"HttpOnly, SameSite=Lax, Secure with HTTPS; regenerated at log-in",As expected,Pass,test_security::test_session_cookie_flags_and_regeneration,1.22
+T064,FR1,30 minutes without activity,Logged out,As expected,Pass,test_security::test_session_times_out_after_30_minutes,1.0
+T065,"FR1, SEC",Log-out,Session cleared; replayed old cookie refused,As expected,Pass,test_security::test_logout_clears_session_and_old_cookie_is_useless,1.17
+T066,FR1,Log-out for every role [admin],Logged out,As expected,Pass,test_security::test_every_role_can_log_out[admin],14.3
+T067,FR1,Log-out for every role [finance_manager],Logged out,As expected,Pass,test_security::test_every_role_can_log_out[finance_manager],0.25
+T068,FR1,Log-out for every role [budget_analyst],Logged out,As expected,Pass,test_security::test_every_role_can_log_out[budget_analyst],0.24
+T069,FR1,Log-out for every role [head_of_department],Logged out,As expected,Pass,test_security::test_every_role_can_log_out[head_of_department],0.24
+T070,FR1,Log-out for every role [management],Logged out,As expected,Pass,test_security::test_every_role_can_log_out[management],0.24
+T071,"FR2, SEC",User deactivated while logged in,Logged out at the next request; cannot log in,As expected,Pass,test_security::test_deactivated_user_logged_out_at_next_request,1.24
+T072,"FR2, SEC",Deactivating/demoting the last administrator,Refused,As expected,Pass,test_security::test_last_active_admin_cannot_be_deactivated_or_demoted,1.58
+T073,"FR2, NFR1",Non-admins creating users,403; no user created,As expected,Pass,test_security::test_only_admin_creates_users_and_changes_roles,1.01
+T074,FR13,User creation and role change,Logged in the audit log,As expected,Pass,test_security::test_user_changes_are_audited,1.22
+T075,SEC,SECRET_KEY,"Random per installation, stored in git-ignored instance/",As expected,Pass,test_security::test_secret_key_is_random_and_stored_in_instance,0.15
+T076,SEC,POST without or with a forged CSRF token,Rejected (400); nothing changed,As expected,Pass,test_security::test_csrf_missing_is_rejected,0.94
+T077,SEC,CSRF token in every form,Every POST form has a token,As expected,Pass,test_security::test_every_form_has_a_csrf_token,0.33
+T078,SEC,XSS payload in dataset and department names,Rendered escaped on every page and in JSON,As expected,Pass,test_security::test_xss_in_dataset_and_department_names_is_escaped,4.73
+T079,SEC,Upload over 10 MB,Rejected with 413 page,As expected,Pass,test_security::test_oversized_upload_rejected,1.23
+T080,SEC,Non-CSV upload [data.xlsx],Rejected,As expected,Pass,test_security::test_non_csv_upload_rejected[data.xlsx],1.0
+T081,SEC,Non-CSV upload [evil.py],Rejected,As expected,Pass,test_security::test_non_csv_upload_rejected[evil.py],1.0
+T082,SEC,Non-CSV upload [noextension],Rejected,As expected,Pass,test_security::test_non_csv_upload_rejected[noextension],1.0
+T083,SEC,Non-CSV upload [x.csv.exe],Rejected,As expected,Pass,test_security::test_non_csv_upload_rejected[x.csv.exe],0.99
+T084,SEC,File name with ../,Sanitised; stored under a random name,As expected,Pass,test_security::test_path_traversal_filename_is_sanitised,1.05
+T085,SEC,File with too many columns,Rejected,As expected,Pass,test_security::test_too_many_columns_rejected,1.07
+T086,SEC,Formula injection in export,Cells starting = + - @ prefixed with ',As expected,Pass,test_security::test_formula_injection_is_neutralised_in_export,4.33
+T087,SEC,Security headers [/login],"CSP, nosniff, DENY, same-origin, no-store present",As expected,Pass,test_security::test_security_headers_present[/login],0.23
+T088,SEC,Security headers [/dashboard],"CSP, nosniff, DENY, same-origin, no-store present",As expected,Pass,test_security::test_security_headers_present[/dashboard],0.27
+T089,SEC,Security headers [/api/chart?dataset=1],"CSP, nosniff, DENY, same-origin, no-store present",As expected,Pass,test_security::test_security_headers_present[/api/chart?dataset=1],0.25
+T090,SEC,Security headers [/nope],"CSP, nosniff, DENY, same-origin, no-store present",As expected,Pass,test_security::test_security_headers_present[/nope],0.23
+T091,SEC,Security headers [/admin/users],"CSP, nosniff, DENY, same-origin, no-store present",As expected,Pass,test_security::test_security_headers_present[/admin/users],0.24
+T092,SEC,No inline scripts/styles; no |safe,None found; CSP without unsafe-inline,As expected,Pass,test_security::test_csp_has_no_unsafe_inline_and_templates_have_no_inline_script,0.01
+T093,"NFR6, NFR8",Works offline,No external URLs; Chart.js served locally,As expected,Pass,test_security::test_no_external_resources,0.01
+T094,SEC,500 and 404 pages,Friendly page; no stack trace or file path; debug off,As expected,Pass,test_security::test_error_pages_show_no_stack_trace,0.58
+T095,"SEC, NFR8",Default server address,"127.0.0.1, debug off",As expected,Pass,test_security::test_server_binds_to_localhost_by_default,0.0
+T096,FR13,Audit log in the app,Read-only page; no edit/delete route,As expected,Pass,test_security::test_audit_log_has_no_edit_or_delete_route,0.0
+T097,SEC,Database backup script,Dated copy that can be opened,As expected,Pass,test_security::test_backup_script,0.11
+T098,NFR1,Role x route matrix covers every route,No route missing from the matrix,As expected,Pass,test_web::test_route_list_covers_every_endpoint,0.0
+T099,NFR1,Every route declares its roles,All routes decorated,As expected,Pass,test_web::test_every_route_has_a_role_decorator,0.0
+T100,NFR1,Deny by default,A route without a decorator returns 403,As expected,Pass,test_web::test_route_without_decorator_is_denied,0.57
+T101,NFR1,Role x route permissions (Table 3.6) [admin],Allowed routes reachable; all others 403,As expected,Pass,test_web::test_role_route_matrix[admin],6.46
+T102,NFR1,Role x route permissions (Table 3.6) [finance_manager],Allowed routes reachable; all others 403,As expected,Pass,test_web::test_role_route_matrix[finance_manager],6.64
+T103,NFR1,Role x route permissions (Table 3.6) [budget_analyst],Allowed routes reachable; all others 403,As expected,Pass,test_web::test_role_route_matrix[budget_analyst],6.56
+T104,NFR1,Role x route permissions (Table 3.6) [head_of_department],Allowed routes reachable; all others 403,As expected,Pass,test_web::test_role_route_matrix[head_of_department],6.83
+T105,NFR1,Role x route permissions (Table 3.6) [management],Allowed routes reachable; all others 403,As expected,Pass,test_web::test_role_route_matrix[management],6.7
+T106,FR1,Pages without logging in,Redirected to the log-in page,As expected,Pass,test_web::test_logged_out_user_is_sent_to_login,0.02
+T107,"FR10, SEC",Head of Department changing URL/query parameters [/dashboard?dataset={d}&series=Hospital%20total],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/dashboard?dataset={d}&series=Hospital%20total],0.25
+T108,"FR10, SEC",Head of Department changing URL/query parameters [/dashboard?dataset={d}&series=Laboratory],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/dashboard?dataset={d}&series=Laboratory],0.23
+T109,"FR10, SEC",Head of Department changing URL/query parameters [/api/chart?dataset={d}&series=Laboratory],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/api/chart?dataset={d}&series=Laboratory],0.23
+T110,"FR10, SEC",Head of Department changing URL/query parameters [/api/chart?dataset={d}&series=Hospital%20total],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/api/chart?dataset={d}&series=Hospital%20total],0.24
+T111,"FR10, SEC",Head of Department changing URL/query parameters [/export.csv?dataset={d}&series=Laboratory],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/export.csv?dataset={d}&series=Laboratory],0.24
+T112,"FR10, SEC",Head of Department changing URL/query parameters [/export.csv?dataset={d}&series=Hospital%20total],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/export.csv?dataset={d}&series=Hospital%20total],0.25
+T113,"FR10, SEC",Head of Department changing URL/query parameters [/print?dataset={d}&series=Surgery/Theatre],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/print?dataset={d}&series=Surgery/Theatre],0.25
+T114,"FR10, SEC",Head of Department changing URL/query parameters [/alerts?dataset={d}&series=Hospital%20total],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/alerts?dataset={d}&series=Hospital%20total],0.24
+T115,"FR10, SEC",Head of Department changing URL/query parameters [/dashboard?dataset={np}],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/dashboard?dataset={np}],0.24
+T116,"FR10, SEC",Head of Department changing URL/query parameters [/export.csv?dataset={np}],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/export.csv?dataset={np}],0.28
+T117,"FR10, SEC",Head of Department changing URL/query parameters [/api/chart?dataset={np}&series=Laboratory],"403, no other department's data",As expected,Pass,test_web::test_hod_url_tampering_gets_403[/api/chart?dataset={np}&series=Laboratory],0.33
+T118,FR10,"Head of Department dashboard, chart data and export",Only their own department,As expected,Pass,test_web::test_hod_sees_only_own_department,0.34
+T119,FR16,Head of Department alerts page,Only their own department's alerts,As expected,Pass,test_web::test_hod_sees_only_own_alerts,0.25
+T120,FR10,Head of Department of another department,Only Laboratory; Pharmacy refused,As expected,Pass,test_web::test_hod_for_laboratory_sees_only_laboratory,0.28
+T121,FR9,Dashboard (monthly/quarterly/annual),"Cards, chart, share chart, table, currency sign, alert months",As expected,Pass,test_web::test_dashboard_parts,0.4
+T122,FR12,Management dashboard,Dashboard shown without export (Table 3.6),As expected,Pass,test_web::test_management_dashboard_has_no_export,0.27
+T123,FR16,Alert link to the dashboard,Dashboard opens with the alert month marked,As expected,Pass,test_web::test_alert_links_to_marked_chart,0.29
+T124,FR16,Alert count badge in the menu,"Correct count, scoped to the user",As expected,Pass,test_web::test_alert_badge_in_menu,0.47
+T125,"FR11, NFR5",Model performance page,"Metrics, chosen model, baseline and reconciliation comparison",As expected,Pass,test_web::test_performance_page,0.25
+T126,FR12,CSV export and print view,All series exported; ranges consistent; print page shown,As expected,Pass,test_web::test_export_and_print,0.51
+T127,FR4,Bad uploads through the web page [bad_missing_column.csv-Missing required column],Clear message and template link,As expected,Pass,test_web::test_upload_validation_errors_show_message_and_template[bad_missing_column.csv-Missing required column],0.29
+T128,FR4,Bad uploads through the web page [bad_invalid_dates.csv-could not be read],Clear message and template link,As expected,Pass,test_web::test_upload_validation_errors_show_message_and_template[bad_invalid_dates.csv-could not be read],0.3
+T129,FR4,Bad uploads through the web page [bad_non_numeric_revenue.csv-not numbers],Clear message and template link,As expected,Pass,test_web::test_upload_validation_errors_show_message_and_template[bad_non_numeric_revenue.csv-not numbers],0.29
+T130,FR4,Bad uploads through the web page [bad_only_24_months.csv-at least 36],Clear message and template link,As expected,Pass,test_web::test_upload_validation_errors_show_message_and_template[bad_only_24_months.csv-at least 36],0.29
+T131,"FR5, FR6",Upload of TH01_raw through the web page,Cleaning report shown; dataset stored; file stored under a random name,As expected,Pass,test_web::test_upload_success_shows_cleaning_report,0.55
+T132,FR4,Template download,CSV with the template columns,As expected,Pass,test_web::test_template_download,0.25
+T133,"FR7, FR8",Train from the web page,Run succeeds and becomes active,As expected,Pass,test_web::test_train_from_web_makes_run_active,3.47
+T134,NFR4,Failed training through the web,Failure message shown; old forecasts unchanged,As expected,Pass,test_web::test_failed_run_from_web_keeps_old_active_run,3.99
+T135,FR15,Add the 2025 months through the web,"Months added, cleaning report shown, retrained automatically",As expected,Pass,test_web::test_append_2025_months_through_web,12.76
+T136,FR15,Adding the same months again through the web,Rejected unless 'replace' is ticked,As expected,Pass,test_web::test_duplicate_months_rejected_unless_confirmed,22.96
+T137,FR16,Shock file through the web,"Alerts for Pharmacy and total, Mar-Apr 2025; shown and logged",As expected,Pass,test_web::test_shock_file_raises_alerts_for_pharmacy_and_total,13.34
+T138,FR16,Normal 2025 months through the web,All alerts above the range (Limitation L1),As expected,Pass,test_web::test_normal_file_alerts_are_upward_price_step,12.71
+T139,FR16,Head of Department alerts after new months,Only Pharmacy alerts,As expected,Pass,test_web::test_hod_sees_only_own_department_alerts_after_append,13.14

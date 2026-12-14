@@ -71,3 +71,230 @@ Training the starting dataset (TH01 to Dec 2024)...
 127.0.0.1 - - [14/Dec/2026 14:37:03] "GET /runs/2/status.json HTTP/1.1" 200 -
 127.0.0.1 - - [14/Dec/2026 14:37:06] "GET /runs/2/status.json HTTP/1.1" 200 -
 127.0.0.1 - - [14/Dec/2026 14:37:09] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:13] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:16] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:19] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:22] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:25] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:28] "GET /runs/2/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:31] "GET /runs/2/status.json HTTP/1.1" 200 -
+  saved 14_fm_training_status_succeeded.png
+127.0.0.1 - - [14/Dec/2026 14:37:32] "GET /new-months HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:32] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:37:32] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 15_fm_new_months_form.png
+127.0.0.1 - - [14/Dec/2026 14:37:34] "POST /new-months HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:34] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:37:34] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 16_fm_new_months_result_alerts.png
+127.0.0.1 - - [14/Dec/2026 14:37:35] "GET /runs/3 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:36] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:37:36] "GET /static/js/run_status.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:37:36] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:37:38] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:41] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:45] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:48] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:51] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:54] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:37:58] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:01] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:04] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:07] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:10] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:13] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:16] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:20] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:23] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:26] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:30] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:33] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:36] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:39] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:42] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:46] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:49] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:52] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:55] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:38:58] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:02] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:05] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:08] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:12] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:15] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:18] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:21] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:24] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:27] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:30] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:33] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:36] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:39] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:42] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:46] "GET /runs/3/status.json HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /runs/3/status.json HTTP/1.1" 200 -
+  saved 17_fm_retraining_succeeded.png
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /dashboard?dataset=1&period=M HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:49] "GET /api/chart?dataset=1&series=Hospital+total&period=M HTTP/1.1" 200 -
+  saved 18_fm_dashboard_monthly_total.png
+127.0.0.1 - - [14/Dec/2026 14:39:51] "GET /dashboard?dataset=1&period=Q HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:51] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:51] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:51] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:51] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:52] "GET /api/chart?dataset=1&series=Hospital+total&period=Q HTTP/1.1" 200 -
+  saved 19_fm_dashboard_quarterly_total.png
+127.0.0.1 - - [14/Dec/2026 14:39:55] "GET /dashboard?dataset=1&period=A HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:55] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:55] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:55] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:55] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:56] "GET /api/chart?dataset=1&series=Hospital+total&period=A HTTP/1.1" 200 -
+  saved 20_fm_dashboard_annual_total.png
+127.0.0.1 - - [14/Dec/2026 14:39:58] "GET /alerts?dataset=1 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:39:58] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:39:58] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 21_fm_alerts.png
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /dashboard?dataset=1&series=Pharmacy&period=M&highlight=2025-03 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:00] "GET /api/chart?dataset=1&series=Pharmacy&period=M HTTP/1.1" 200 -
+  saved 22_fm_dashboard_pharmacy_alert_marked.png
+127.0.0.1 - - [14/Dec/2026 14:40:02] "GET /performance?dataset=1 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:03] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:03] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 23_fm_model_performance.png
+127.0.0.1 - - [14/Dec/2026 14:40:05] "GET /print?dataset=1&period=Q HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:06] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:06] "GET /static/js/print.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:06] "GET /static/css/print.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:06] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 24_fm_print_view.png
+127.0.0.1 - - [14/Dec/2026 14:40:07] "GET /datasets HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:07] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:07] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 25_fm_datasets.png
+127.0.0.1 - - [14/Dec/2026 14:40:08] "GET /train HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:08] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:08] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 26_fm_train_page.png
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /dashboard?dataset=3 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:10] "GET /api/chart?dataset=3&series=Hospital+total&period=M HTTP/1.1" 200 -
+  saved 27_fm_dashboard_demo_5_departments.png
+127.0.0.1 - - [14/Dec/2026 14:40:14] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:14] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:14] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "GET /static/js/chart.umd.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:16] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:17] "GET /api/chart?dataset=3&series=Hospital+total&period=M HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:17] "GET /dashboard?dataset=1&series=Laboratory HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:18] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:18] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:18] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:18] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:18] "GET /api/chart?dataset=1&series=Laboratory&period=M HTTP/1.1" 200 -
+  saved 30_ba_dashboard.png
+127.0.0.1 - - [14/Dec/2026 14:40:21] "GET /performance?dataset=1 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:21] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:21] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 31_ba_model_performance.png
+127.0.0.1 - - [14/Dec/2026 14:40:24] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:24] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:24] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "GET /static/js/chart.umd.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:26] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:27] "GET /api/chart?dataset=3&series=Pharmacy&period=M HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:28] "GET /dashboard?dataset=1 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:28] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:28] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:28] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:28] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:29] "GET /api/chart?dataset=1&series=Pharmacy&period=M HTTP/1.1" 200 -
+  saved 40_hod_dashboard_own_department.png
+127.0.0.1 - - [14/Dec/2026 14:40:31] "GET /alerts?dataset=1 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:31] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:31] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 41_hod_alerts_own_department.png
+127.0.0.1 - - [14/Dec/2026 14:40:32] "GET /dashboard?dataset=1&series=Hospital%20total HTTP/1.1" 403 -
+127.0.0.1 - - [14/Dec/2026 14:40:32] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:32] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 42_hod_403_total_by_url.png
+127.0.0.1 - - [14/Dec/2026 14:40:33] "GET /export.csv?dataset=1&series=Laboratory HTTP/1.1" 403 -
+127.0.0.1 - - [14/Dec/2026 14:40:33] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:33] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 43_hod_403_other_department_export.png
+127.0.0.1 - - [14/Dec/2026 14:40:34] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:34] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:34] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /static/js/chart.umd.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:35] "GET /api/chart?dataset=3&series=Hospital+total&period=M HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /dashboard?dataset=1&period=Q HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /static/js/dashboard.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /static/js/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:36] "GET /api/chart?dataset=1&series=Hospital+total&period=Q HTTP/1.1" 200 -
+  saved 50_mgmt_dashboard.png
+127.0.0.1 - - [14/Dec/2026 14:40:38] "GET /performance?dataset=1 HTTP/1.1" 403 -
+127.0.0.1 - - [14/Dec/2026 14:40:38] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:38] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 51_mgmt_403_model_performance.png
+127.0.0.1 - - [14/Dec/2026 14:40:39] "GET /login HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:39] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:40] "GET /static/js/forms.js HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:40] "POST /login HTTP/1.1" 302 -
+127.0.0.1 - - [14/Dec/2026 14:40:40] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:40] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:40] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:41] "GET /admin/users HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:41] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:41] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 60_admin_users.png
+127.0.0.1 - - [14/Dec/2026 14:40:42] "GET /admin/users/new HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:42] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:42] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 61_admin_new_user_form.png
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /admin/users/4 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 62_admin_edit_hod.png
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /admin/audit HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:43] "GET /static/js/forms.js HTTP/1.1" 304 -
+  saved 63_admin_audit_log.png
+127.0.0.1 - - [14/Dec/2026 14:40:45] "GET /dashboard HTTP/1.1" 403 -
+127.0.0.1 - - [14/Dec/2026 14:40:45] "GET /static/js/forms.js HTTP/1.1" 304 -
+127.0.0.1 - - [14/Dec/2026 14:40:45] "GET /static/css/style.css HTTP/1.1" 304 -
+  saved 64_admin_403_dashboard.png
+34 screenshots in C:\Users\hp\OneDrive\Desktop\claude_code_pack\hrps\reports\screenshots
+Browser console errors: 7
+   http://127.0.0.1:50397/login: Failed to load resource: the server responded with a status of 404 (NOT FOUND)
+   http://127.0.0.1:50397/login: Failed to load resource: the server responded with a status of 401 (UNAUTHORIZED)
+   http://127.0.0.1:50397/upload: Failed to load resource: the server responded with a status of 400 (BAD REQUEST)
+   http://127.0.0.1:50397/dashboard?dataset=1&series=Hospital%20total: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+   http://127.0.0.1:50397/export.csv?dataset=1&series=Laboratory: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+   http://127.0.0.1:50397/performance?dataset=1: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)
+   http://127.0.0.1:50397/dashboard: Failed to load resource: the server responded with a status of 403 (FORBIDDEN)

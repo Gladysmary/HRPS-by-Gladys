@@ -164,10 +164,63 @@ Average MASE over all series in the backtest (the base forecasts are the selecte
 
 - All runs are well under the 5-minute limit. Cleaning took under 0.4 s.
 - The 10-year, 10-series case (MD_H09) took 130.9 s.
-- Page load times (NFR2, 3 seconds): see the test and screenshot notes below.
+- Page load times (NFR2, 3 seconds), from `reports/page_load_times.csv` (`scripts/measure_page_times.py`: Microsoft Edge driven by Playwright, local server, TH01 dataset with an active run, one warm-up load not counted then 5 timed loads per page; each time runs until the network is idle, which adds about 0.5 s of waiting, so the figures are on the high side):
+
+  | Page | Median (s) | Max (s) |
+  |---|---|---|
+  | Dashboard, monthly, hospital total | 0.817 | 0.874 |
+  | Dashboard, quarterly, hospital total | 0.890 | 0.964 |
+  | Dashboard, annual, hospital total | 1.083 | 1.661 |
+  | Dashboard, monthly, Pharmacy | 0.991 | 1.407 |
+  | Alerts | 0.722 | 0.779 |
+  | Model performance | 0.648 | 0.651 |
+  | Print view, quarterly | 1.183 | 3.893 |
+  | Dashboard, Head of Department | 0.878 | 1.329 |
+
+  Every median is under 1.2 s. 39 of the 40 timed loads were under 3 s; one of the five print-view loads took 3.9 s. The other four print-view loads were close to 1.2 s, so this looks like a one-off delay on the laptop rather than a slow page, but it is reported as measured. The print view is not part of the everyday dashboard.
 
 ### Tests – `reports/test_results.csv`
-TEST_RESULTS_PLACEHOLDER
+All test results come from one full run of `python scripts/make_test_results.py`, which runs pytest and reads its JUnit XML (`reports/pytest_results.xml`) to build `reports/test_results.csv` (Test ID, Requirement, Description, Expected, Actual, Pass/Fail).
+
+**Result: 139 test cases, 139 passed, 0 failed** (pytest: "139 passed in 386.24s"). The full log is in `reports/make_test_results_log.txt`.
+
+| Test file | Test cases |
+|---|---|
+| `tests/test_database.py` | 13 |
+| `tests/test_demo_uploads.py` | 9 |
+| `tests/test_engine.py` | 33 |
+| `tests/test_security.py` | 42 |
+| `tests/test_web.py` | 42 |
+
+Test cases per requirement (a case that covers two requirements is counted under both; SEC means the security requirements in the prompt):
+
+| Requirement | Test cases | Passed |
+|---|---|---|
+| FR1 | 8 | 8 |
+| FR2 | 5 | 5 |
+| FR3 | 5 | 5 |
+| FR4 | 16 | 16 |
+| FR5 | 7 | 7 |
+| FR6 | 4 | 4 |
+| FR7 | 5 | 5 |
+| FR8 | 7 | 7 |
+| FR9 | 3 | 3 |
+| FR10 | 13 | 13 |
+| FR11 | 1 | 1 |
+| FR12 | 2 | 2 |
+| FR13 | 4 | 4 |
+| FR14 | 1 | 1 |
+| FR15 | 8 | 8 |
+| FR16 | 10 | 10 |
+| NFR1 | 11 | 11 |
+| NFR2 | 1 | 1 |
+| NFR4 | 5 | 5 |
+| NFR5 | 2 | 2 |
+| NFR6 | 1 | 1 |
+| NFR8 | 2 | 2 |
+| SEC | 44 | 44 |
+
+NFR3 (usability) and NFR7 (maintainability) are tested only in part (for example, clear upload error messages), and the look of the pages is not tested automatically. These are shown by the screenshots in `reports/screenshots/` (34 pages, no Content-Security-Policy violations in the browser console) and by the code structure.
 
 ### Security scans – `reports/security/`
 - `bandit -r app engine db`: 0 high, 0 medium, 1 low (B112, explained under Design decisions).
@@ -194,7 +247,7 @@ TEST_RESULTS_PLACEHOLDER
 | FR15 Add new months, clean, retrain | `engine/pipeline.py::append_new_months`; `db/training.py::add_new_months`; `data.new_months` | `test_engine.py::test_append_*`; `test_web.py::test_append_2025_months_through_web`, `test_duplicate_months_rejected...` |
 | FR16 Alerts outside the 80% range | `engine/pipeline.py::compute_alerts`; `app/routes/alerts.py`; badge; chart marker | `test_engine.py`/`test_web.py::test_shock_file_raises_alerts...`, `test_hod_sees_only_own_alerts`, `test_alert_badge_in_menu`, `test_alert_links_to_marked_chart` |
 | NFR1 Security (hashing, RBAC) | `app/auth.py` (`@requires`, deny by default), werkzeug hashing | `test_web.py::test_role_route_matrix` (5 roles × every route), `test_route_without_decorator_is_denied`; `test_security.py` |
-| NFR2 Performance | Engine; timing printed by `python -m engine.pipeline` | `test_engine.py::test_training_time_under_5_minutes`; `reports/runtimes.csv` |
+| NFR2 Performance | Engine; timing printed by `python -m engine.pipeline`; `scripts/measure_page_times.py` | `test_engine.py::test_training_time_under_5_minutes`; `reports/runtimes.csv`; `reports/page_load_times.csv` (39 of 40 page loads under 3 s) |
 | NFR3 Usability | Plain-language templates, ₦/$ formatting (`app/formatting.py`), clear errors, help notes | `test_web.py::test_upload_validation_errors...`, `test_dashboard_parts`; screenshots |
 | NFR4 Reliability | `db/database.py::save_run_success` (one transaction), `mark_failed`; `db/training.py::execute_run` | `test_database.py::test_failed_run_keeps...`, `test_failure_while_saving_rolls_back`; `test_web.py::test_failed_run_from_web...` |
 | NFR5 Accuracy vs baseline | `backtest.evaluate` (`beats_baseline`); performance page | `test_engine.py::test_backtest_selection_and_baseline_comparison`; `test_web.py::test_performance_page` |

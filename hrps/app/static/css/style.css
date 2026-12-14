@@ -62,6 +62,7 @@ tr.chosen td { background: #eff6ff; font-weight: 600; }
 .stat .value { font-size: 1.7rem; font-weight: 700; margin: 0.2rem 0; }
 .stat .range { font-size: 0.85rem; color: #374151; }
 .grid2 { display: grid; grid-template-columns: 2fr 1fr; gap: 1rem; }
+.grid2.single { grid-template-columns: 1fr; }
 .chart-box { position: relative; height: 340px; }
 @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } }
 

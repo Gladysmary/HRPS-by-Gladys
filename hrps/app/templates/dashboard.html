@@ -41,7 +41,7 @@
     <div class="range">Range {{ cards.next_12.lower|money(ds.currency, true) }} – {{ cards.next_12.upper|money(ds.currency, true) }}</div></div>
 </div>
 
-<div class="grid2">
+<div class="grid2{% if not shares %} single{% endif %}">
   <section class="card chart-card">
     <h2>History and forecast ({{ PERIOD_LABELS[period]|lower }})</h2>
     <div class="chart-box"><canvas id="forecast-chart" role="img" aria-label="Chart of actual revenue, forecast and 80% range"

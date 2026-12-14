@@ -1,0 +1,9 @@
+page,url,repeats,median_s,max_s,within_3s
+Dashboard monthly (total),/dashboard,5,0.817,0.874,True
+Dashboard quarterly (total),/dashboard,5,0.89,0.964,True
+Dashboard annual (total),/dashboard,5,1.083,1.661,True
+Dashboard monthly (Pharmacy),/dashboard,5,0.991,1.407,True
+Alerts,/alerts,5,0.722,0.779,True
+Model performance,/performance,5,0.648,0.651,True
+Print view (quarterly),/print,5,1.183,3.893,False
+Dashboard (Head of Department),/dashboard,5,0.878,1.329,True
